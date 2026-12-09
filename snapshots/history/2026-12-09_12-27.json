@@ -7,7 +7,7 @@
     "vendor": "Taylor Swift",
     "product_type": "CD",
     "created_at": "2025-08-12T13:58:30+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -27,7 +27,7 @@
     "vendor": "Eason Chan",
     "product_type": "Blu-Ray",
     "created_at": "2025-07-25T10:33:30+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Eason Chan",
       "Music"
@@ -47,7 +47,7 @@
     "vendor": "KPop Demon Hunters Cast, HUNTR/X, Saja Boys",
     "product_type": "CD",
     "created_at": "2025-06-26T11:58:23+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KPDH",
       "Music"
@@ -67,7 +67,7 @@
     "vendor": "Taylor Swift",
     "product_type": "Vinyl",
     "created_at": "2024-03-12T10:37:27+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -87,7 +87,7 @@
     "vendor": "Taylor Swift",
     "product_type": "CD",
     "created_at": "2024-02-27T14:11:43+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -107,7 +107,7 @@
     "vendor": "Jay Chou",
     "product_type": "CD",
     "created_at": "2026-03-31T07:52:34+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Jay Chou",
       "Music",
@@ -128,7 +128,7 @@
     "vendor": "Taylor Swift",
     "product_type": "Vinyl",
     "created_at": "2024-03-12T10:35:38+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -148,7 +148,7 @@
     "vendor": "Taylor Swift",
     "product_type": "Vinyl",
     "created_at": "2024-03-12T10:34:30+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -168,7 +168,7 @@
     "vendor": "Fujii Kaze",
     "product_type": "Vinyl",
     "created_at": "2024-12-04T14:58:15+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music"
     ],
@@ -187,7 +187,7 @@
     "vendor": "Fujii Kaze",
     "product_type": "Vinyl",
     "created_at": "2024-12-04T15:04:59+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music"
     ],
@@ -206,7 +206,7 @@
     "vendor": "Olivia Rodrigo",
     "product_type": "Vinyl",
     "created_at": "2026-04-03T00:35:35+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -228,7 +228,7 @@
     "vendor": "Fujii Kaze",
     "product_type": "Vinyl",
     "created_at": "2025-06-13T08:21:12+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music"
     ],
@@ -247,7 +247,7 @@
     "vendor": "Taylor Swift",
     "product_type": "Vinyl",
     "created_at": "2024-02-27T14:12:48+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -267,7 +267,7 @@
     "vendor": "Taylor Swift",
     "product_type": "Vinyl",
     "created_at": "2024-11-27T17:58:11+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -287,7 +287,7 @@
     "vendor": "Olivia Rodrigo",
     "product_type": "Vinyl",
     "created_at": "2024-04-02T14:16:59+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Olivia Rodrigo"
@@ -307,7 +307,7 @@
     "vendor": "Olivia Rodrigo",
     "product_type": "Vinyl",
     "created_at": "2026-04-03T00:42:38+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -329,7 +329,7 @@
     "vendor": "Billie Eilish",
     "product_type": "CD",
     "created_at": "2024-04-09T12:05:36+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Billie Eilish",
       "Music"
@@ -349,7 +349,7 @@
     "vendor": "ALYPH",
     "product_type": "Vinyl",
     "created_at": "2025-10-17T11:06:54+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "ALYPH",
       "Music",
@@ -370,7 +370,7 @@
     "vendor": "KPop Demon Hunters Cast, HUNTR/X, Saja Boys",
     "product_type": "Vinyl",
     "created_at": "2025-07-21T18:48:38+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KPDH",
       "Music"
@@ -390,7 +390,7 @@
     "vendor": "Fujii Kaze",
     "product_type": "CD",
     "created_at": "2025-06-13T08:17:39+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music"
     ],
@@ -409,7 +409,7 @@
     "vendor": "Billie Eilish",
     "product_type": "Vinyl",
     "created_at": "2024-04-09T12:10:36+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Billie Eilish",
       "Music"
@@ -421,6 +421,26 @@
     "available": false,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/HitMeHardAndSoftD2CLP_3.jpg?v=1744877811"
   },
+  "52731107344673": {
+    "product_id": 10352231252257,
+    "title": "dangerous woman tenth anniversary edition 2lp (2026 art)",
+    "handle": "dangerous-woman-tenth-anniversary-edition-2lp-2026-art",
+    "url": "https://umusic.my/products/dangerous-woman-tenth-anniversary-edition-2lp-2026-art",
+    "vendor": "Ariana Grande",
+    "product_type": "Vinyl",
+    "created_at": "2026-05-20T13:15:11+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
+    "tags": [
+      "Ariana Grande",
+      "Music"
+    ],
+    "variant_title": null,
+    "sku": "5718190",
+    "price": "230.00",
+    "compare_at_price": null,
+    "available": false,
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/DangerousWoman2026Ret-1.jpg?v=1779291551"
+  },
   "52572317057313": {
     "product_id": 10320869687585,
     "title": "HIT ME HARD AND SOFT: THE TOUR (LIVE) VINYL",
@@ -429,7 +449,7 @@
     "vendor": "Billie Eilish",
     "product_type": "Vinyl",
     "created_at": "2026-04-16T17:57:52+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Billie Eilish",
       "Music",
@@ -442,25 +462,27 @@
     "available": false,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/HitMeHardAndSoftTheTourLive1.jpg?v=1776334423"
   },
-  "52731107344673": {
-    "product_id": 10352231252257,
-    "title": "dangerous woman tenth anniversary edition 2lp (2026 art)",
-    "handle": "dangerous-woman-tenth-anniversary-edition-2lp-2026-art",
-    "url": "https://umusic.my/products/dangerous-woman-tenth-anniversary-edition-2lp-2026-art",
-    "vendor": "Ariana Grande",
+  "52529751195937": {
+    "product_id": 10306389901601,
+    "title": "you seem pretty sad for a girl so in love - exclusive 'sticky sweet' hot pink vinyl",
+    "handle": "you-seem-pretty-sad-for-a-girl-so-in-love-exclusive-sticky-sweet-hot-pink-vinyl",
+    "url": "https://umusic.my/products/you-seem-pretty-sad-for-a-girl-so-in-love-exclusive-sticky-sweet-hot-pink-vinyl",
+    "vendor": "Olivia Rodrigo",
     "product_type": "Vinyl",
-    "created_at": "2026-05-20T13:15:11+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "created_at": "2026-04-03T00:36:33+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
-      "Ariana Grande",
-      "Music"
+      "Music",
+      "NEW",
+      "Olivia Rodrigo",
+      "seak"
     ],
     "variant_title": null,
-    "sku": "5718190",
-    "price": "230.00",
+    "sku": "5761136",
+    "price": "180.00",
     "compare_at_price": null,
     "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/DangerousWoman2026Ret-1.jpg?v=1779291551"
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/girlsoinlove-exclusive_stickysweet_hotpinkvinyl1.jpg?v=1775148930"
   },
   "51364328407329": {
     "product_id": 10013817831713,
@@ -470,7 +492,7 @@
     "vendor": "Billie Eilish",
     "product_type": "Vinyl",
     "created_at": "2025-06-11T13:45:22+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Billie Eilish",
       "Music"
@@ -490,7 +512,7 @@
     "vendor": "KPop Demon Hunters Cast, HUNTR/X, Saja Boys",
     "product_type": "Vinyl",
     "created_at": "2025-08-07T09:46:26+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KPDH",
       "Music"
@@ -502,68 +524,6 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/KPopDemonHunters_SoundtrackfromtheNetflixFilm_StoreExclusiveLP_SmokeyFuschia_-revealedinclusion.jpg?v=1760346725"
   },
-  "49008393290017": {
-    "product_id": 9343801753889,
-    "title": "1989 (Taylor\u2019s Version) Vinyl",
-    "handle": "1989-taylor-s-version-vinyl",
-    "url": "https://umusic.my/products/1989-taylor-s-version-vinyl",
-    "vendor": "Taylor Swift",
-    "product_type": "Vinyl",
-    "created_at": "2024-05-15T16:49:37+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
-    "tags": [
-      "Music",
-      "Taylor Swift"
-    ],
-    "variant_title": null,
-    "sku": "5554214",
-    "price": "200.00",
-    "compare_at_price": null,
-    "available": false,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/1989_Taylor_sVersion_Vinyl.jpg?v=1756950470"
-  },
-  "52529751195937": {
-    "product_id": 10306389901601,
-    "title": "you seem pretty sad for a girl so in love - exclusive 'sticky sweet' hot pink vinyl",
-    "handle": "you-seem-pretty-sad-for-a-girl-so-in-love-exclusive-sticky-sweet-hot-pink-vinyl",
-    "url": "https://umusic.my/products/you-seem-pretty-sad-for-a-girl-so-in-love-exclusive-sticky-sweet-hot-pink-vinyl",
-    "vendor": "Olivia Rodrigo",
-    "product_type": "Vinyl",
-    "created_at": "2026-04-03T00:36:33+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
-    "tags": [
-      "Music",
-      "NEW",
-      "Olivia Rodrigo",
-      "seak"
-    ],
-    "variant_title": null,
-    "sku": "5761136",
-    "price": "180.00",
-    "compare_at_price": null,
-    "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/girlsoinlove-exclusive_stickysweet_hotpinkvinyl1.jpg?v=1775148930"
-  },
-  "51512521752865": {
-    "product_id": 10072180031777,
-    "title": "FEAR and DREAMS World Tour 2 CD",
-    "handle": "fear-and-dreams-world-tour-2-cd",
-    "url": "https://umusic.my/products/fear-and-dreams-world-tour-2-cd",
-    "vendor": "Eason Chan",
-    "product_type": "CD",
-    "created_at": "2025-07-25T10:34:51+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
-    "tags": [
-      "Eason Chan",
-      "Music"
-    ],
-    "variant_title": null,
-    "sku": "7862426",
-    "price": "200.00",
-    "compare_at_price": null,
-    "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/Fear_Dreams2CD_FrontMock.jpg?v=1753410983"
-  },
   "50355299320097": {
     "product_id": 9707968299297,
     "title": "Short n' Sweet Alternate Cover Limited Edition International CD",
@@ -572,7 +532,7 @@
     "vendor": "Sabrina Carpenter",
     "product_type": "CD",
     "created_at": "2024-09-23T16:36:25+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -585,6 +545,46 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/AlternateCD.jpg?v=1727083247"
   },
+  "49008393290017": {
+    "product_id": 9343801753889,
+    "title": "1989 (Taylor\u2019s Version) Vinyl",
+    "handle": "1989-taylor-s-version-vinyl",
+    "url": "https://umusic.my/products/1989-taylor-s-version-vinyl",
+    "vendor": "Taylor Swift",
+    "product_type": "Vinyl",
+    "created_at": "2024-05-15T16:49:37+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
+    "tags": [
+      "Music",
+      "Taylor Swift"
+    ],
+    "variant_title": null,
+    "sku": "5554214",
+    "price": "200.00",
+    "compare_at_price": null,
+    "available": false,
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/1989_Taylor_sVersion_Vinyl.jpg?v=1756950470"
+  },
+  "51512521752865": {
+    "product_id": 10072180031777,
+    "title": "FEAR and DREAMS World Tour 2 CD",
+    "handle": "fear-and-dreams-world-tour-2-cd",
+    "url": "https://umusic.my/products/fear-and-dreams-world-tour-2-cd",
+    "vendor": "Eason Chan",
+    "product_type": "CD",
+    "created_at": "2025-07-25T10:34:51+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
+    "tags": [
+      "Eason Chan",
+      "Music"
+    ],
+    "variant_title": null,
+    "sku": "7862426",
+    "price": "200.00",
+    "compare_at_price": null,
+    "available": true,
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/Fear_Dreams2CD_FrontMock.jpg?v=1753410983"
+  },
   "48602988871969": {
     "product_id": 9181640917281,
     "title": "HIT ME HARD AND SOFT Excl. Vinyl",
@@ -593,7 +593,7 @@
     "vendor": "Billie Eilish",
     "product_type": "Vinyl",
     "created_at": "2024-04-09T12:08:07+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Billie Eilish",
       "Music"
@@ -613,7 +613,7 @@
     "vendor": "Justin Bieber",
     "product_type": "CD",
     "created_at": "2025-07-11T15:14:49+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Justin Bieber",
       "Music",
@@ -634,7 +634,7 @@
     "vendor": "Lady Gaga",
     "product_type": "CD",
     "created_at": "2024-09-25T14:20:37+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Lady Gaga",
       "Music"
@@ -654,7 +654,7 @@
     "vendor": "Lady Gaga",
     "product_type": "Vinyl",
     "created_at": "2025-01-27T17:45:48+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Lady Gaga",
       "Music"
@@ -674,7 +674,7 @@
     "vendor": "keshi",
     "product_type": "Vinyl",
     "created_at": "2024-09-05T15:47:42+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "keshi",
       "Music"
@@ -694,7 +694,7 @@
     "vendor": "Lady Gaga",
     "product_type": "Vinyl",
     "created_at": "2025-02-22T14:12:18+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Lady Gaga",
       "Music"
@@ -714,7 +714,7 @@
     "vendor": "Lady Gaga",
     "product_type": "CD",
     "created_at": "2025-01-27T17:42:06+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Lady Gaga",
       "Music"
@@ -734,7 +734,7 @@
     "vendor": "Olivia Rodrigo",
     "product_type": "CD",
     "created_at": "2024-09-10T19:03:51+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -747,26 +747,6 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/GUTS-CD.jpg?v=1791510264"
   },
-  "51550441341217": {
-    "product_id": 10088333443361,
-    "title": "SOUR standard vinyl",
-    "handle": "sour-standard-vinyl",
-    "url": "https://umusic.my/products/sour-standard-vinyl",
-    "vendor": "Olivia Rodrigo",
-    "product_type": "Vinyl",
-    "created_at": "2025-08-05T15:29:23+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
-    "tags": [
-      "Music",
-      "Olivia Rodrigo"
-    ],
-    "variant_title": null,
-    "sku": "3810641",
-    "price": "150.00",
-    "compare_at_price": null,
-    "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/SOURLP.jpg?v=1791510408"
-  },
   "54217770369313": {
     "product_id": 10643044532513,
     "title": "STARBOY 2LP",
@@ -775,7 +755,7 @@
     "vendor": "The Weeknd",
     "product_type": "Vinyl",
     "created_at": "2026-10-29T09:16:58+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -788,6 +768,26 @@
     "available": false,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/STARBOY2LP.jpg?v=1793237629"
   },
+  "51550441341217": {
+    "product_id": 10088333443361,
+    "title": "SOUR standard vinyl",
+    "handle": "sour-standard-vinyl",
+    "url": "https://umusic.my/products/sour-standard-vinyl",
+    "vendor": "Olivia Rodrigo",
+    "product_type": "Vinyl",
+    "created_at": "2025-08-05T15:29:23+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
+    "tags": [
+      "Music",
+      "Olivia Rodrigo"
+    ],
+    "variant_title": null,
+    "sku": "3810641",
+    "price": "150.00",
+    "compare_at_price": null,
+    "available": true,
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/SOURLP.jpg?v=1791510408"
+  },
   "52731105050913": {
     "product_id": 10352230433057,
     "title": "dangerous woman tenth anniversary edition 2lp (2026 art - store exclusive)",
@@ -796,7 +796,7 @@
     "vendor": "Ariana Grande",
     "product_type": "Vinyl",
     "created_at": "2026-05-20T13:13:42+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Ariana Grande",
       "Music"
@@ -816,7 +816,7 @@
     "vendor": "The Weeknd",
     "product_type": "Vinyl",
     "created_at": "2024-11-30T01:31:42+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "The Weeknd"
@@ -836,7 +836,7 @@
     "vendor": "keshi",
     "product_type": "CD",
     "created_at": "2024-04-24T01:36:01+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "keshi",
       "Music"
@@ -856,7 +856,7 @@
     "vendor": "Ariana Grande",
     "product_type": "Vinyl",
     "created_at": "2024-04-02T00:04:47+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Ariana Grande",
       "Music"
@@ -876,7 +876,7 @@
     "vendor": "Ariana Grande",
     "product_type": "Vinyl",
     "created_at": "2024-04-02T00:00:25+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Ariana Grande",
       "Music"
@@ -896,7 +896,7 @@
     "vendor": "Ariana Grande",
     "product_type": "Vinyl",
     "created_at": "2026-05-20T13:11:45+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Ariana Grande",
       "Music"
@@ -916,7 +916,7 @@
     "vendor": "Ariana Grande",
     "product_type": "Vinyl",
     "created_at": "2025-11-26T14:47:51+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Ariana Grande",
       "Music"
@@ -936,7 +936,7 @@
     "vendor": "HUNTR/X (EJAE, Audrey Nuna, and REI AMI)",
     "product_type": "Vinyl",
     "created_at": "2025-08-04T10:05:12+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KPDH",
       "Music"
@@ -956,7 +956,7 @@
     "vendor": "KPop Demon Hunters Cast, HUNTR/X, Saja Boys",
     "product_type": "Vinyl",
     "created_at": "2025-06-30T10:30:30+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KPDH",
       "Music"
@@ -976,7 +976,7 @@
     "vendor": "Lady Gaga",
     "product_type": "Vinyl",
     "created_at": "2025-03-10T08:51:25+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Lady Gaga",
       "Music"
@@ -996,7 +996,7 @@
     "vendor": "Olivia Rodrigo",
     "product_type": "Vinyl",
     "created_at": "2026-11-03T00:27:00+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Olivia Rodrigo",
@@ -1017,7 +1017,7 @@
     "vendor": "KPop Demon Hunters Cast, HUNTR/X, Saja Boys",
     "product_type": "CD",
     "created_at": "2025-08-07T09:54:14+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KPDH",
       "Music"
@@ -1037,7 +1037,7 @@
     "vendor": "Taylor Swift",
     "product_type": "Vinyl",
     "created_at": "2024-05-15T18:16:56+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -1057,7 +1057,7 @@
     "vendor": "Sabrina Carpenter",
     "product_type": "Vinyl",
     "created_at": "2025-07-29T11:19:59+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Sabrina Carpenter"
@@ -1077,7 +1077,7 @@
     "vendor": "Lady Gaga",
     "product_type": "Vinyl",
     "created_at": "2025-03-10T08:52:14+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Lady Gaga",
       "Music"
@@ -1097,7 +1097,7 @@
     "vendor": "Sabrina Carpenter",
     "product_type": "Vinyl",
     "created_at": "2024-09-23T16:40:52+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -1118,7 +1118,7 @@
     "vendor": "Billie Eilish",
     "product_type": "Vinyl",
     "created_at": "2024-04-09T12:06:52+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Billie Eilish",
       "Music"
@@ -1138,7 +1138,7 @@
     "vendor": "Troye Sivan",
     "product_type": "Vinyl",
     "created_at": "2025-12-04T19:16:31+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -1151,6 +1151,46 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/BlueNeighbourhood_TenYearsOn_-LimitedEditionBlush_Blue2LPVinyl.jpg?v=1786636501"
   },
+  "51367346077985": {
+    "product_id": 10014500225313,
+    "title": "Man's Best Friend Standard LP",
+    "handle": "mans-best-friend-standard-lp",
+    "url": "https://umusic.my/products/mans-best-friend-standard-lp",
+    "vendor": "Sabrina Carpenter",
+    "product_type": "Vinyl",
+    "created_at": "2025-06-12T12:46:59+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
+    "tags": [
+      "Music",
+      "Sabrina Carpenter"
+    ],
+    "variant_title": null,
+    "sku": "7831661",
+    "price": "180.00",
+    "compare_at_price": null,
+    "available": true,
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/Man_sBestFriendStandardLP.jpg?v=1749703937"
+  },
+  "51044184523041": {
+    "product_id": 9910737338657,
+    "title": "eternal sunshine deluxe: brighter days ahead cd",
+    "handle": "eternal-sunshine-deluxe-brighter-days-ahead-cd",
+    "url": "https://umusic.my/products/eternal-sunshine-deluxe-brighter-days-ahead-cd",
+    "vendor": "Ariana Grande",
+    "product_type": "CD",
+    "created_at": "2025-03-17T17:25:02+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
+    "tags": [
+      "Ariana Grande",
+      "Music"
+    ],
+    "variant_title": null,
+    "sku": "6807641",
+    "price": "70.00",
+    "compare_at_price": null,
+    "available": true,
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/eternalsunshinedeluxe-brighterdaysaheadcd.jpg?v=1742203621"
+  },
   "50942189732129": {
     "product_id": 9880035852577,
     "title": "Short n' Sweet Alternate Cover Limited Edition LP",
@@ -1159,7 +1199,7 @@
     "vendor": "Sabrina Carpenter",
     "product_type": "Vinyl",
     "created_at": "2025-02-22T15:43:33+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -1180,7 +1220,7 @@
     "vendor": "Lady Gaga",
     "product_type": "Vinyl",
     "created_at": "2024-09-25T14:22:52+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Lady Gaga",
       "Music"
@@ -1200,7 +1240,7 @@
     "vendor": "Ariana Grande",
     "product_type": "Vinyl",
     "created_at": "2024-04-01T23:58:55+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Ariana Grande",
       "Music"
@@ -1220,7 +1260,7 @@
     "vendor": "Lady Gaga",
     "product_type": "Vinyl",
     "created_at": "2026-05-29T22:02:25+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Lady Gaga",
       "Music",
@@ -1241,7 +1281,7 @@
     "vendor": "Billie Eilish",
     "product_type": "Vinyl",
     "created_at": "2026-03-27T00:58:09+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Billie Eilish",
       "Music",
@@ -1262,7 +1302,7 @@
     "vendor": "Justin Bieber",
     "product_type": "Vinyl",
     "created_at": "2025-10-30T13:04:37+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Justin Bieber",
       "Music"
@@ -1282,7 +1322,7 @@
     "vendor": "Justin Bieber",
     "product_type": "Vinyl",
     "created_at": "2025-07-11T15:15:49+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Justin Bieber",
       "Music",
@@ -1295,26 +1335,6 @@
     "available": false,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/SWAG2LP.jpg?v=1783096595"
   },
-  "51367346077985": {
-    "product_id": 10014500225313,
-    "title": "Man's Best Friend Standard LP",
-    "handle": "mans-best-friend-standard-lp",
-    "url": "https://umusic.my/products/mans-best-friend-standard-lp",
-    "vendor": "Sabrina Carpenter",
-    "product_type": "Vinyl",
-    "created_at": "2025-06-12T12:46:59+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
-    "tags": [
-      "Music",
-      "Sabrina Carpenter"
-    ],
-    "variant_title": null,
-    "sku": "7831661",
-    "price": "180.00",
-    "compare_at_price": null,
-    "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/Man_sBestFriendStandardLP.jpg?v=1749703937"
-  },
   "51213220479265": {
     "product_id": 9968953131297,
     "title": "Hurry Up Tomorrow (Complete Edition) 2LP",
@@ -1323,7 +1343,7 @@
     "vendor": "The Weeknd",
     "product_type": "Vinyl",
     "created_at": "2025-04-24T14:39:48+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -1336,26 +1356,6 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/HurryUpTomorrow_CompleteEdition_2LP.jpg?v=1793233241"
   },
-  "51044184523041": {
-    "product_id": 9910737338657,
-    "title": "eternal sunshine deluxe: brighter days ahead cd",
-    "handle": "eternal-sunshine-deluxe-brighter-days-ahead-cd",
-    "url": "https://umusic.my/products/eternal-sunshine-deluxe-brighter-days-ahead-cd",
-    "vendor": "Ariana Grande",
-    "product_type": "CD",
-    "created_at": "2025-03-17T17:25:02+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
-    "tags": [
-      "Ariana Grande",
-      "Music"
-    ],
-    "variant_title": null,
-    "sku": "6807641",
-    "price": "70.00",
-    "compare_at_price": null,
-    "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/eternalsunshinedeluxe-brighterdaysaheadcd.jpg?v=1742203621"
-  },
   "48602992181537": {
     "product_id": 9181643112737,
     "title": "HIT ME HARD AND SOFT Excl. Grey Vinyl",
@@ -1364,7 +1364,7 @@
     "vendor": "Billie Eilish",
     "product_type": "Vinyl",
     "created_at": "2024-04-09T12:09:11+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Billie Eilish",
       "Music"
@@ -1384,7 +1384,7 @@
     "vendor": "SIENNA SPIRO",
     "product_type": "Vinyl",
     "created_at": "2026-05-20T19:17:46+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -1405,7 +1405,7 @@
     "vendor": "Wicked Movie Cast, Cynthia Erivo, Ariana Grande",
     "product_type": "Vinyl",
     "created_at": "2025-09-17T17:06:51+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Wicked"
@@ -1425,7 +1425,7 @@
     "vendor": "Insomniacks",
     "product_type": "Vinyl",
     "created_at": "2025-07-17T18:29:04+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Insomniacks",
       "Music"
@@ -1445,7 +1445,7 @@
     "vendor": "Conan Gray",
     "product_type": "Vinyl",
     "created_at": "2025-06-12T18:07:42+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Conan Gray",
       "Music"
@@ -1465,7 +1465,7 @@
     "vendor": "The Weeknd",
     "product_type": "CD",
     "created_at": "2024-11-30T01:30:40+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "The Weeknd"
@@ -1485,7 +1485,7 @@
     "vendor": "Gracie Abrams",
     "product_type": "CD",
     "created_at": "2024-10-18T12:35:50+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Gracie Abrams",
       "Music"
@@ -1505,7 +1505,7 @@
     "vendor": "Katy Perry",
     "product_type": "Vinyl",
     "created_at": "2024-05-09T15:31:34+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Katy Perry",
       "Music"
@@ -1525,7 +1525,7 @@
     "vendor": "Daniel Caesar",
     "product_type": "Vinyl",
     "created_at": "2026-04-14T15:49:13+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Daniel Caesar",
       "Music",
@@ -1546,7 +1546,7 @@
     "vendor": "Wicked Movie Cast, Cynthia Erivo, Ariana Grande",
     "product_type": "Vinyl",
     "created_at": "2025-11-12T10:30:13+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Wicked"
@@ -1566,7 +1566,7 @@
     "vendor": "Sabrina Carpenter",
     "product_type": "CD",
     "created_at": "2024-09-23T16:35:31+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -1579,6 +1579,26 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/StandardCD_a5bb1673-5e92-4e82-a532-4de5c03a2e6d.jpg?v=1727082972"
   },
+  "49008914235681": {
+    "product_id": 9343973392673,
+    "title": "Lover Standard Edition Physical CD",
+    "handle": "lover-standard-edition-physical-cd",
+    "url": "https://umusic.my/products/lover-standard-edition-physical-cd",
+    "vendor": "Taylor Swift",
+    "product_type": "CD",
+    "created_at": "2024-05-15T18:01:14+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
+    "tags": [
+      "Music",
+      "Taylor Swift"
+    ],
+    "variant_title": null,
+    "sku": "7792868I",
+    "price": "60.00",
+    "compare_at_price": null,
+    "available": true,
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/LoverStandardEditionPhysicalCD.jpg?v=1756200086"
+  },
   "48507503345953": {
     "product_id": 9142944694561,
     "title": "eternal sunshine (exclusive cover no. 1) cd",
@@ -1587,7 +1607,7 @@
     "vendor": "Ariana Grande",
     "product_type": "CD",
     "created_at": "2024-04-01T23:52:49+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Ariana Grande",
       "Music"
@@ -1607,7 +1627,7 @@
     "vendor": "Olivia Rodrigo",
     "product_type": "Vinyl",
     "created_at": "2026-05-22T23:57:28+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -1629,7 +1649,7 @@
     "vendor": "Daniel Caesar",
     "product_type": "Vinyl",
     "created_at": "2026-04-10T14:48:57+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Daniel Caesar",
       "Music",
@@ -1642,6 +1662,26 @@
     "available": false,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/Sonofspergy2LP.jpg?v=1775803804"
   },
+  "51819589566753": {
+    "product_id": 10132170408225,
+    "title": "Wicked: For Good \u2013 The Soundtrack Glinda Vinyl",
+    "handle": "wicked-for-good-the-soundtrack-glinda-vinyl",
+    "url": "https://umusic.my/products/wicked-for-good-the-soundtrack-glinda-vinyl",
+    "vendor": "Wicked Movie Cast, Cynthia Erivo, Ariana Grande",
+    "product_type": "Vinyl",
+    "created_at": "2025-09-17T17:04:48+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
+    "tags": [
+      "Music",
+      "Wicked"
+    ],
+    "variant_title": null,
+    "sku": "7875630",
+    "price": "230.00",
+    "compare_at_price": null,
+    "available": true,
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/WickedForGood_TheSoundtrackGlindaVinyl.jpg?v=1758160150"
+  },
   "49008512303393": {
     "product_id": 9343836553505,
     "title": "Red (Taylor's Version) CD (Explicit)",
@@ -1650,7 +1690,7 @@
     "vendor": "Taylor Swift",
     "product_type": "CD",
     "created_at": "2024-05-15T17:00:51+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -1662,25 +1702,26 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/Red_Taylor_sVersion_CD_Explicit.jpg?v=1756864214"
   },
-  "49008914235681": {
-    "product_id": 9343973392673,
-    "title": "Lover Standard Edition Physical CD",
-    "handle": "lover-standard-edition-physical-cd",
-    "url": "https://umusic.my/products/lover-standard-edition-physical-cd",
-    "vendor": "Taylor Swift",
-    "product_type": "CD",
-    "created_at": "2024-05-15T18:01:14+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+  "54767211970849": {
+    "product_id": 10811706736929,
+    "title": "dangerous woman 2lp (milky black marble)",
+    "handle": "dangerous-woman-2lp-milky-black-marble",
+    "url": "https://umusic.my/products/dangerous-woman-2lp-milky-black-marble",
+    "vendor": "Ariana Grande",
+    "product_type": "Vinyl",
+    "created_at": "2026-11-27T23:26:55+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
+      "Ariana Grande",
       "Music",
-      "Taylor Swift"
+      "NEW"
     ],
     "variant_title": null,
-    "sku": "7792868I",
-    "price": "60.00",
+    "sku": "5766795",
+    "price": "200.00",
     "compare_at_price": null,
     "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/LoverStandardEditionPhysicalCD.jpg?v=1756200086"
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/dangerouswoman2lp_milkyblackmarble.jpg?v=1795794959"
   },
   "52529766629665": {
     "product_id": 10306391933217,
@@ -1690,7 +1731,7 @@
     "vendor": "Olivia Rodrigo",
     "product_type": "Vinyl",
     "created_at": "2026-04-03T00:43:33+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -1704,6 +1745,26 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/girlsoinlove-exclusive180-gramvinyl.jpg?v=1775149794"
   },
+  "52038630965537": {
+    "product_id": 10191908733217,
+    "title": "positions lp (coke bottle clear)",
+    "handle": "positions-lp-coke-bottle-clear",
+    "url": "https://umusic.my/products/positions-lp-coke-bottle-clear",
+    "vendor": "Ariana Grande",
+    "product_type": "Vinyl",
+    "created_at": "2025-11-26T14:50:52+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
+    "tags": [
+      "Ariana Grande",
+      "Music"
+    ],
+    "variant_title": null,
+    "sku": "3545090",
+    "price": "150.00",
+    "compare_at_price": null,
+    "available": true,
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/positionslp_cokebottleclear.jpg?v=1764144728"
+  },
   "52038618939681": {
     "product_id": 10191908143393,
     "title": "my everything lp (half clear / purple)",
@@ -1712,7 +1773,7 @@
     "vendor": "Ariana Grande",
     "product_type": "Vinyl",
     "created_at": "2025-11-26T14:49:56+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Ariana Grande",
       "Music"
@@ -1732,7 +1793,7 @@
     "vendor": "Justin Bieber",
     "product_type": "CD",
     "created_at": "2025-10-30T12:59:42+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Justin Bieber",
       "Music"
@@ -1752,7 +1813,7 @@
     "vendor": "5 Seconds Of Summer",
     "product_type": "Vinyl",
     "created_at": "2025-09-24T12:21:26+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "5SOS",
       "Music",
@@ -1773,7 +1834,7 @@
     "vendor": "5 Seconds Of Summer",
     "product_type": "CD",
     "created_at": "2025-09-24T12:20:27+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "5SOS",
       "Music",
@@ -1786,26 +1847,6 @@
     "available": false,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/Everyone_sAStar_CD.jpg?v=1760670119"
   },
-  "51819589566753": {
-    "product_id": 10132170408225,
-    "title": "Wicked: For Good \u2013 The Soundtrack Glinda Vinyl",
-    "handle": "wicked-for-good-the-soundtrack-glinda-vinyl",
-    "url": "https://umusic.my/products/wicked-for-good-the-soundtrack-glinda-vinyl",
-    "vendor": "Wicked Movie Cast, Cynthia Erivo, Ariana Grande",
-    "product_type": "Vinyl",
-    "created_at": "2025-09-17T17:04:48+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
-    "tags": [
-      "Music",
-      "Wicked"
-    ],
-    "variant_title": null,
-    "sku": "7875630",
-    "price": "230.00",
-    "compare_at_price": null,
-    "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/WickedForGood_TheSoundtrackGlindaVinyl.jpg?v=1758160150"
-  },
   "51603746423073": {
     "product_id": 10103031464225,
     "title": "Rare 5-Year Anniversary Store Exclusive Deluxe Vinyl",
@@ -1814,7 +1855,7 @@
     "vendor": "Selena Gomez",
     "product_type": "Vinyl",
     "created_at": "2025-08-18T12:14:17+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Selena Gomez"
@@ -1834,7 +1875,7 @@
     "vendor": "Wicked Movie Cast, Cynthia Erivo, Ariana Grande",
     "product_type": "CD",
     "created_at": "2024-10-09T16:03:34+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Wicked"
@@ -1854,7 +1895,7 @@
     "vendor": "Taylor Swift",
     "product_type": "Vinyl",
     "created_at": "2024-05-15T18:03:41+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -1874,7 +1915,7 @@
     "vendor": "Taylor Swift",
     "product_type": "Vinyl",
     "created_at": "2024-05-15T18:25:54+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -1894,7 +1935,7 @@
     "vendor": "Ariana Grande",
     "product_type": "CD",
     "created_at": "2024-04-01T23:54:02+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Ariana Grande",
       "Music"
@@ -1914,7 +1955,7 @@
     "vendor": "DOLLA",
     "product_type": "CD",
     "created_at": "2024-03-15T14:38:23+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "DOLLA",
       "Music"
@@ -1926,27 +1967,6 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/ALBUM.jpg?v=1713798358"
   },
-  "54767211970849": {
-    "product_id": 10811706736929,
-    "title": "dangerous woman 2lp (milky black marble)",
-    "handle": "dangerous-woman-2lp-milky-black-marble",
-    "url": "https://umusic.my/products/dangerous-woman-2lp-milky-black-marble",
-    "vendor": "Ariana Grande",
-    "product_type": "Vinyl",
-    "created_at": "2026-11-27T23:26:55+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
-    "tags": [
-      "Ariana Grande",
-      "Music",
-      "NEW"
-    ],
-    "variant_title": null,
-    "sku": "5766795",
-    "price": "200.00",
-    "compare_at_price": null,
-    "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/dangerouswoman2lp_milkyblackmarble.jpg?v=1795794959"
-  },
   "54218077503777": {
     "product_id": 10643261227297,
     "title": "DAWN FM 2LP",
@@ -1955,7 +1975,7 @@
     "vendor": "The Weeknd",
     "product_type": "Vinyl",
     "created_at": "2026-10-29T09:44:38+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -1976,7 +1996,7 @@
     "vendor": "Fujii Kaze",
     "product_type": "CD",
     "created_at": "2026-02-10T14:38:06+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Fujii Kaze",
       "Music",
@@ -1989,25 +2009,26 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/HELPEVERHURTNEVER_CD.jpg?v=1770706615"
   },
-  "52038630965537": {
-    "product_id": 10191908733217,
-    "title": "positions lp (coke bottle clear)",
-    "handle": "positions-lp-coke-bottle-clear",
-    "url": "https://umusic.my/products/positions-lp-coke-bottle-clear",
-    "vendor": "Ariana Grande",
-    "product_type": "Vinyl",
-    "created_at": "2025-11-26T14:50:52+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+  "51922323046689": {
+    "product_id": 10160208642337,
+    "title": "Everyone\u2019s A Star! (Ashton Deluxe) Store Exclusive CD",
+    "handle": "everyones-a-star-ashton-deluxe-store-exclusive-cd",
+    "url": "https://umusic.my/products/everyones-a-star-ashton-deluxe-store-exclusive-cd",
+    "vendor": "5 Seconds Of Summer",
+    "product_type": "CD",
+    "created_at": "2025-10-16T17:31:27+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
-      "Ariana Grande",
-      "Music"
+      "5SOS",
+      "Music",
+      "NEW"
     ],
     "variant_title": null,
-    "sku": "3545090",
-    "price": "150.00",
+    "sku": "8808241",
+    "price": "90.00",
     "compare_at_price": null,
-    "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/positionslp_cokebottleclear.jpg?v=1764144728"
+    "available": false,
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/Everyone_sAStar_AshtonDeluxe_StoreExclusiveCD-Front.jpg?v=1760669408"
   },
   "51367915094305": {
     "product_id": 10014635753761,
@@ -2017,7 +2038,7 @@
     "vendor": "Conan Gray",
     "product_type": "CD",
     "created_at": "2025-06-12T18:07:05+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Conan Gray",
       "Music"
@@ -2037,7 +2058,7 @@
     "vendor": "Ariana Grande",
     "product_type": "Vinyl",
     "created_at": "2025-03-17T17:14:39+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Ariana Grande",
       "Music"
@@ -2049,6 +2070,27 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/myeverything10th.jpg?v=1742202988"
   },
+  "52736918126881": {
+    "product_id": 10352356163873,
+    "title": "Visitor Standard Tangerine Vinyl",
+    "handle": "visitor-standard-tangerine-vinyl",
+    "url": "https://umusic.my/products/visitor-standard-tangerine-vinyl",
+    "vendor": "SIENNA SPIRO",
+    "product_type": "Vinyl",
+    "created_at": "2026-05-20T19:14:32+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
+    "tags": [
+      "Music",
+      "NEW",
+      "SIENNA SPIRO"
+    ],
+    "variant_title": null,
+    "sku": "5747477",
+    "price": "150.00",
+    "compare_at_price": null,
+    "available": true,
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/VisitorStandardTangerineVinyl.jpg?v=1791941000"
+  },
   "52663015276833": {
     "product_id": 10344013627681,
     "title": "Daughter from Hell - Lavender Vinyl (GA Exclusive)",
@@ -2057,7 +2099,7 @@
     "vendor": "Gracie Abrams",
     "product_type": "Vinyl",
     "created_at": "2026-05-11T23:56:02+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Gracie Abrams",
       "Music",
@@ -2078,7 +2120,7 @@
     "vendor": "Niall Horan",
     "product_type": "CD",
     "created_at": "2026-03-19T12:38:23+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Niall Horan"
@@ -2098,7 +2140,7 @@
     "vendor": "Elliot James Reay",
     "product_type": "Vinyl",
     "created_at": "2025-11-29T00:21:51+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "BFCM",
       "Elliot James Reay",
@@ -2119,7 +2161,7 @@
     "vendor": "5 Seconds Of Summer",
     "product_type": "Vinyl",
     "created_at": "2025-11-28T18:55:25+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "5SOS",
       "Music",
@@ -2140,7 +2182,7 @@
     "vendor": "5 Seconds Of Summer",
     "product_type": "CD",
     "created_at": "2025-10-16T17:35:57+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "5SOS",
       "Music",
@@ -2161,7 +2203,7 @@
     "vendor": "5 Seconds Of Summer",
     "product_type": "CD",
     "created_at": "2025-10-16T17:30:23+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "5SOS",
       "Music",
@@ -2182,7 +2224,7 @@
     "vendor": "KATSEYE",
     "product_type": "Vinyl",
     "created_at": "2025-05-07T11:49:58+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KATSEYE",
       "Music"
@@ -2202,7 +2244,7 @@
     "vendor": "Gracie Abrams",
     "product_type": "Vinyl",
     "created_at": "2024-10-18T12:33:41+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Gracie Abrams",
       "Music"
@@ -2222,7 +2264,7 @@
     "vendor": "Wicked Movie Cast, Cynthia Erivo, Ariana Grande",
     "product_type": "Vinyl",
     "created_at": "2024-10-09T16:19:39+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Wicked"
@@ -2242,7 +2284,7 @@
     "vendor": "Wicked Movie Cast, Cynthia Erivo, Ariana Grande",
     "product_type": "Vinyl",
     "created_at": "2024-10-09T15:58:47+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Wicked"
@@ -2262,7 +2304,7 @@
     "vendor": "Katy Perry",
     "product_type": "Vinyl",
     "created_at": "2024-07-12T13:31:24+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Katy Perry",
       "Music"
@@ -2274,6 +2316,26 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/LPDeluxe.jpg?v=1720765359"
   },
+  "49009002938657": {
+    "product_id": 9344029688097,
+    "title": "Midnights: Mahogany Edition Vinyl",
+    "handle": "midnights-mahogany-edition-vinyl",
+    "url": "https://umusic.my/products/midnights-mahogany-edition-vinyl",
+    "vendor": "Taylor Swift",
+    "product_type": "Vinyl",
+    "created_at": "2024-05-15T18:25:11+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
+    "tags": [
+      "Music",
+      "Taylor Swift"
+    ],
+    "variant_title": null,
+    "sku": "4579007",
+    "price": "180.00",
+    "compare_at_price": null,
+    "available": true,
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/MidnightsMahoganyEditionVinyl.jpg?v=1756869968"
+  },
   "48954294894881": {
     "product_id": 9325899284769,
     "title": "Prism (10th Anniversary Edition): Exclusive Splatter Vinyl 2LP",
@@ -2282,7 +2344,7 @@
     "vendor": "Katy Perry",
     "product_type": "Vinyl",
     "created_at": "2024-05-09T15:39:11+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Katy Perry",
       "Music"
@@ -2302,7 +2364,7 @@
     "vendor": "Ariana Grande",
     "product_type": "Vinyl",
     "created_at": "2024-05-08T12:56:53+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Ariana Grande",
       "Music"
@@ -2314,6 +2376,27 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/yourstruly10th.jpg?v=1742199745"
   },
+  "54218129572129": {
+    "product_id": 10643308085537,
+    "title": "AFTER HOURS 2LP",
+    "handle": "after-hours-2lp",
+    "url": "https://umusic.my/products/after-hours-2lp",
+    "vendor": "The Weeknd",
+    "product_type": "Vinyl",
+    "created_at": "2026-10-29T09:50:08+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
+    "tags": [
+      "Music",
+      "NEW",
+      "The Weeknd"
+    ],
+    "variant_title": null,
+    "sku": "0881840",
+    "price": "220.00",
+    "compare_at_price": null,
+    "available": true,
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/AFTERHOURS2LP.jpg?v=1793238688"
+  },
   "53186416247073": {
     "product_id": 10475800592673,
     "title": "Wishbone Deluxe 2LP (Moths Silver Edition)",
@@ -2322,7 +2405,7 @@
     "vendor": "Conan Gray",
     "product_type": "Vinyl",
     "created_at": "2026-08-04T18:18:10+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Conan Gray",
       "Music",
@@ -2343,7 +2426,7 @@
     "vendor": "Billie Eilish",
     "product_type": "Vinyl",
     "created_at": "2026-03-27T00:57:19+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Billie Eilish",
       "Music",
@@ -2364,7 +2447,7 @@
     "vendor": "KPop Demon Hunters Cast, HUNTR/X, Saja Boys",
     "product_type": "Vinyl",
     "created_at": "2025-12-18T13:37:24+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KPDH",
       "Music",
@@ -2385,7 +2468,7 @@
     "vendor": "Niall Horan",
     "product_type": "Vinyl",
     "created_at": "2025-11-27T12:23:19+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -2406,7 +2489,7 @@
     "vendor": "Justin Bieber",
     "product_type": "Vinyl",
     "created_at": "2025-10-30T23:20:24+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Justin Bieber",
       "Music"
@@ -2426,7 +2509,7 @@
     "vendor": "5 Seconds Of Summer",
     "product_type": "CD",
     "created_at": "2025-10-16T17:34:47+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "5SOS",
       "Music",
@@ -2439,27 +2522,6 @@
     "available": false,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/Everyone_sAStar_LukeDeluxe_StoreExclusiveCD-Front.jpg?v=1760669669"
   },
-  "51922323046689": {
-    "product_id": 10160208642337,
-    "title": "Everyone\u2019s A Star! (Ashton Deluxe) Store Exclusive CD",
-    "handle": "everyones-a-star-ashton-deluxe-store-exclusive-cd",
-    "url": "https://umusic.my/products/everyones-a-star-ashton-deluxe-store-exclusive-cd",
-    "vendor": "5 Seconds Of Summer",
-    "product_type": "CD",
-    "created_at": "2025-10-16T17:31:27+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
-    "tags": [
-      "5SOS",
-      "Music",
-      "NEW"
-    ],
-    "variant_title": null,
-    "sku": "8808241",
-    "price": "90.00",
-    "compare_at_price": null,
-    "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/Everyone_sAStar_AshtonDeluxe_StoreExclusiveCD-Front.jpg?v=1760669408"
-  },
   "51854276591905": {
     "product_id": 10142499045665,
     "title": "In A Dream (5th Anniversary Red & Blue Swirl LP)",
@@ -2468,7 +2530,7 @@
     "vendor": "Troye Sivan",
     "product_type": "Vinyl",
     "created_at": "2025-09-26T16:07:19+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Troye Sivan"
@@ -2488,7 +2550,7 @@
     "vendor": "Selena Gomez",
     "product_type": "Vinyl",
     "created_at": "2025-08-18T12:13:00+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Selena Gomez"
@@ -2508,7 +2570,7 @@
     "vendor": "Saja Boys (Andrew Choi, Neckwav, Danny Chung, Kevin Woo, and samUIL Lee)",
     "product_type": "Vinyl",
     "created_at": "2025-08-04T10:06:36+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KPDH",
       "Music"
@@ -2528,7 +2590,7 @@
     "vendor": "KATSEYE",
     "product_type": "Vinyl",
     "created_at": "2025-06-12T08:11:25+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KATSEYE",
       "Music"
@@ -2548,7 +2610,7 @@
     "vendor": "KATSEYE",
     "product_type": "CD",
     "created_at": "2025-05-07T11:47:18+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KATSEYE",
       "Music"
@@ -2568,7 +2630,7 @@
     "vendor": "The Weeknd",
     "product_type": "CD",
     "created_at": "2025-04-24T14:35:53+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "The Weeknd"
@@ -2588,7 +2650,7 @@
     "vendor": "Billie Eilish",
     "product_type": "Vinyl",
     "created_at": "2025-04-17T16:22:27+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Billie Eilish",
       "Music"
@@ -2608,7 +2670,7 @@
     "vendor": "The Weeknd",
     "product_type": "Vinyl",
     "created_at": "2025-04-16T17:26:10+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "The Weeknd"
@@ -2628,7 +2690,7 @@
     "vendor": "Elliot James Reay",
     "product_type": "Vinyl",
     "created_at": "2025-03-06T12:11:14+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Elliot James Reay",
       "Music"
@@ -2648,7 +2710,7 @@
     "vendor": "Joaquin Phoenix, Lady Gaga, Cast of Joker: Folie \u00e0 Deux",
     "product_type": "CD",
     "created_at": "2024-09-22T13:10:55+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Lady Gaga",
       "Music",
@@ -2669,7 +2731,7 @@
     "vendor": "Gracie Abrams",
     "product_type": "Vinyl",
     "created_at": "2024-06-26T16:10:56+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Gracie Abrams",
       "Music"
@@ -2681,26 +2743,6 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/TheSecretofUs-Vinyl.jpg?v=1778496359"
   },
-  "49009002938657": {
-    "product_id": 9344029688097,
-    "title": "Midnights: Mahogany Edition Vinyl",
-    "handle": "midnights-mahogany-edition-vinyl",
-    "url": "https://umusic.my/products/midnights-mahogany-edition-vinyl",
-    "vendor": "Taylor Swift",
-    "product_type": "Vinyl",
-    "created_at": "2024-05-15T18:25:11+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
-    "tags": [
-      "Music",
-      "Taylor Swift"
-    ],
-    "variant_title": null,
-    "sku": "4579007",
-    "price": "180.00",
-    "compare_at_price": null,
-    "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/MidnightsMahoganyEditionVinyl.jpg?v=1756869968"
-  },
   "49008557785377": {
     "product_id": 9343850938657,
     "title": "1. the \"in the trees\" edition deluxe cd",
@@ -2709,7 +2751,7 @@
     "vendor": "Taylor Swift",
     "product_type": "CD",
     "created_at": "2024-05-15T17:07:16+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -2729,7 +2771,7 @@
     "vendor": "Halsey",
     "product_type": "Vinyl",
     "created_at": "2024-04-30T18:33:52+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Halsey",
       "Music"
@@ -2741,48 +2783,6 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/04.D2CAlternateCoverVinyl_Purple.jpg?v=1754028900"
   },
-  "54218129572129": {
-    "product_id": 10643308085537,
-    "title": "AFTER HOURS 2LP",
-    "handle": "after-hours-2lp",
-    "url": "https://umusic.my/products/after-hours-2lp",
-    "vendor": "The Weeknd",
-    "product_type": "Vinyl",
-    "created_at": "2026-10-29T09:50:08+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
-    "tags": [
-      "Music",
-      "NEW",
-      "The Weeknd"
-    ],
-    "variant_title": null,
-    "sku": "0881840",
-    "price": "220.00",
-    "compare_at_price": null,
-    "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/AFTERHOURS2LP.jpg?v=1793238688"
-  },
-  "52736918126881": {
-    "product_id": 10352356163873,
-    "title": "Visitor Standard Tangerine Vinyl",
-    "handle": "visitor-standard-tangerine-vinyl",
-    "url": "https://umusic.my/products/visitor-standard-tangerine-vinyl",
-    "vendor": "SIENNA SPIRO",
-    "product_type": "Vinyl",
-    "created_at": "2026-05-20T19:14:32+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
-    "tags": [
-      "Music",
-      "NEW",
-      "SIENNA SPIRO"
-    ],
-    "variant_title": null,
-    "sku": "5747477",
-    "price": "150.00",
-    "compare_at_price": null,
-    "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/VisitorStandardTangerineVinyl.jpg?v=1791941000"
-  },
   "52270177911073": {
     "product_id": 10239543083297,
     "title": "The Great Divide Headlights In The Dark Vinyl",
@@ -2791,7 +2791,7 @@
     "vendor": "Noah Kahan",
     "product_type": "Vinyl",
     "created_at": "2026-01-29T14:30:38+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -2812,7 +2812,7 @@
     "vendor": "KPop Demon Hunters Cast, HUNTR/X, Saja Boys",
     "product_type": "Vinyl",
     "created_at": "2025-11-04T11:43:10+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KPDH",
       "Music",
@@ -2833,7 +2833,7 @@
     "vendor": "Justin Bieber",
     "product_type": "Vinyl",
     "created_at": "2025-09-04T15:19:47+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Justin Bieber",
       "Music",
@@ -2854,7 +2854,7 @@
     "vendor": "5 Seconds Of Summer",
     "product_type": "Vinyl",
     "created_at": "2025-09-24T12:22:20+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "5SOS",
       "Music",
@@ -2875,7 +2875,7 @@
     "vendor": "Wicked Movie Cast, Cynthia Erivo, Ariana Grande",
     "product_type": "CD",
     "created_at": "2025-09-17T17:02:06+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Wicked"
@@ -2895,7 +2895,7 @@
     "vendor": "KATSEYE",
     "product_type": "CD",
     "created_at": "2025-05-07T11:45:43+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KATSEYE",
       "Music"
@@ -2915,7 +2915,7 @@
     "vendor": "Hozier",
     "product_type": "Vinyl",
     "created_at": "2024-11-11T18:43:53+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Hozier",
       "Music"
@@ -2935,7 +2935,7 @@
     "vendor": "Katy Perry",
     "product_type": "CD",
     "created_at": "2024-07-12T13:28:37+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Katy Perry",
       "Music"
@@ -2955,7 +2955,7 @@
     "vendor": "Taylor Swift",
     "product_type": "Vinyl",
     "created_at": "2024-05-15T18:13:40+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -2975,7 +2975,7 @@
     "vendor": "Taylor Swift",
     "product_type": "CD",
     "created_at": "2024-05-15T17:06:18+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -2995,7 +2995,7 @@
     "vendor": "Katy Perry",
     "product_type": "Vinyl",
     "created_at": "2024-05-09T15:22:34+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Katy Perry",
       "Music"
@@ -3015,7 +3015,7 @@
     "vendor": "Various Artists",
     "product_type": "Vinyl",
     "created_at": "2024-04-30T19:04:07+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Disney",
       "Music"
@@ -3035,7 +3035,7 @@
     "vendor": "Various Artists",
     "product_type": "Vinyl",
     "created_at": "2024-04-30T19:05:49+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Disney",
       "Music"
@@ -3055,7 +3055,7 @@
     "vendor": "Ariana Grande",
     "product_type": "Vinyl",
     "created_at": "2024-04-02T00:03:29+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Ariana Grande",
       "Music"
@@ -3075,7 +3075,7 @@
     "vendor": "Olivia Rodrigo",
     "product_type": "Cassette",
     "created_at": "2026-11-03T00:33:08+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Olivia Rodrigo",
@@ -3096,7 +3096,7 @@
     "vendor": "The Weeknd",
     "product_type": "Vinyl",
     "created_at": "2026-10-29T09:39:10+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -3109,6 +3109,27 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/MyDearMelancholy_1LP.jpg?v=1793238098"
   },
+  "53798789218593": {
+    "product_id": 10590520148257,
+    "title": "Visitor (Deluxe Unplugged) Yellow Vinyl",
+    "handle": "visitor-deluxe-unplugged-yellow-vinyl",
+    "url": "https://umusic.my/products/visitor-deluxe-unplugged-yellow-vinyl",
+    "vendor": "SIENNA SPIRO",
+    "product_type": "Vinyl",
+    "created_at": "2026-10-16T00:28:23+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
+    "tags": [
+      "Music",
+      "Pre-Order",
+      "SIENNA SPIRO"
+    ],
+    "variant_title": null,
+    "sku": "6166172",
+    "price": "160.00",
+    "compare_at_price": null,
+    "available": true,
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/Visitor_DeluxeUnplugged_StoreExclusiveYellowVinyl.jpg?v=1792082773"
+  },
   "53712006480161": {
     "product_id": 10588397338913,
     "title": "expectations - \u2018LA behavior' translucent blue cassette",
@@ -3117,7 +3138,7 @@
     "vendor": "Olivia Rodrigo",
     "product_type": "Cassette",
     "created_at": "2026-10-13T23:36:11+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Olivia Rodrigo",
@@ -3139,7 +3160,7 @@
     "vendor": "KATSEYE",
     "product_type": "CD",
     "created_at": "2026-04-15T20:51:53+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KATSEYE",
       "Music",
@@ -3160,7 +3181,7 @@
     "vendor": "Noah Kahan",
     "product_type": "Vinyl",
     "created_at": "2026-01-29T14:23:00+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -3181,7 +3202,7 @@
     "vendor": "Noah Kahan",
     "product_type": "CD",
     "created_at": "2026-01-29T14:21:48+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -3202,7 +3223,7 @@
     "vendor": "Justin Bieber",
     "product_type": "Vinyl",
     "created_at": "2025-09-04T15:22:31+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Justin Bieber",
       "Music",
@@ -3223,7 +3244,7 @@
     "vendor": "Justin Bieber",
     "product_type": "Vinyl",
     "created_at": "2025-09-04T15:20:26+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Justin Bieber",
       "Music",
@@ -3244,7 +3265,7 @@
     "vendor": "Wicked Movie Cast, Cynthia Erivo, Ariana Grande",
     "product_type": "Vinyl",
     "created_at": "2025-09-17T17:03:55+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Wicked"
@@ -3264,7 +3285,7 @@
     "vendor": "Nine Inch Nails",
     "product_type": "Vinyl",
     "created_at": "2025-08-06T16:37:46+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NIN",
@@ -3285,7 +3306,7 @@
     "vendor": "Ernie Zakri",
     "product_type": "CD",
     "created_at": "2025-05-20T14:55:13+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Ernie Zakri",
       "Music"
@@ -3305,7 +3326,7 @@
     "vendor": "KATSEYE",
     "product_type": "Vinyl",
     "created_at": "2025-05-07T11:53:07+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KATSEYE",
       "Music"
@@ -3325,7 +3346,7 @@
     "vendor": "KATSEYE",
     "product_type": "CD",
     "created_at": "2025-05-07T11:52:09+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KATSEYE",
       "Music"
@@ -3345,7 +3366,7 @@
     "vendor": "Kendrick Lamar",
     "product_type": "Vinyl",
     "created_at": "2025-04-17T16:51:06+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Kendrick Lamar",
       "Music"
@@ -3365,7 +3386,7 @@
     "vendor": "Selena Gomez, benny blanco",
     "product_type": "Vinyl",
     "created_at": "2025-02-22T18:07:49+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -3386,7 +3407,7 @@
     "vendor": "Lady Gaga",
     "product_type": "Vinyl",
     "created_at": "2024-09-25T14:21:53+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Lady Gaga",
       "Music"
@@ -3406,7 +3427,7 @@
     "vendor": "Justin Bieber",
     "product_type": "CD",
     "created_at": "2024-09-11T17:58:56+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Justin Bieber",
       "Music"
@@ -3426,7 +3447,7 @@
     "vendor": "Taylor Swift",
     "product_type": "CD",
     "created_at": "2024-05-15T17:20:17+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -3446,7 +3467,7 @@
     "vendor": "Ariana Grande",
     "product_type": "CD",
     "created_at": "2024-05-08T13:00:00+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Ariana Grande",
       "Music"
@@ -3466,7 +3487,7 @@
     "vendor": "The Weeknd",
     "product_type": "CD",
     "created_at": "2026-11-07T00:50:15+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "The Weeknd"
@@ -3478,26 +3499,26 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/DAWNFMCD.jpg?v=1793984020"
   },
-  "53798789218593": {
-    "product_id": 10590520148257,
-    "title": "Visitor (Deluxe Unplugged) Yellow Vinyl",
-    "handle": "visitor-deluxe-unplugged-yellow-vinyl",
-    "url": "https://umusic.my/products/visitor-deluxe-unplugged-yellow-vinyl",
-    "vendor": "SIENNA SPIRO",
+  "53316932501793": {
+    "product_id": 10510794391841,
+    "title": "Glitter 25th Anniversary (Glittering Pink) 2LP",
+    "handle": "glitter-25th-anniversary-glittering-pink-2lp",
+    "url": "https://umusic.my/products/glitter-25th-anniversary-glittering-pink-2lp",
+    "vendor": "Mariah Carey",
     "product_type": "Vinyl",
-    "created_at": "2026-10-16T00:28:23+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "created_at": "2026-08-20T11:42:52+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
+      "Mariah Carey",
       "Music",
-      "Pre-Order",
-      "SIENNA SPIRO"
+      "Pre-Order"
     ],
     "variant_title": null,
-    "sku": "6166172",
-    "price": "160.00",
+    "sku": "6124627",
+    "price": "250.00",
     "compare_at_price": null,
     "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/Visitor_DeluxeUnplugged_StoreExclusiveYellowVinyl.jpg?v=1792082773"
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/MariahCarey-Glitter25thAnniversary_GlitteringPink_2LP.jpg?v=1787197472"
   },
   "53250944205089": {
     "product_id": 10501857181985,
@@ -3507,7 +3528,7 @@
     "vendor": "Troye Sivan",
     "product_type": "Vinyl",
     "created_at": "2026-08-13T19:13:20+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Pre-Order",
@@ -3528,7 +3549,7 @@
     "vendor": "Conan Gray",
     "product_type": "CD",
     "created_at": "2026-08-04T18:12:22+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Conan Gray",
       "Music",
@@ -3549,7 +3570,7 @@
     "vendor": "Sam Smith",
     "product_type": "Vinyl",
     "created_at": "2026-06-19T09:07:56+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Pre-Order",
@@ -3570,7 +3591,7 @@
     "vendor": "Gracie Abrams",
     "product_type": "CD",
     "created_at": "2026-05-11T23:53:44+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Gracie Abrams",
       "Music",
@@ -3591,7 +3612,7 @@
     "vendor": "KATSEYE",
     "product_type": "CD",
     "created_at": "2026-04-15T20:49:43+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KATSEYE",
       "Music",
@@ -3612,7 +3633,7 @@
     "vendor": "KATSEYE",
     "product_type": "Vinyl",
     "created_at": "2026-04-15T20:32:20+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KATSEYE",
       "Music",
@@ -3633,7 +3654,7 @@
     "vendor": "Noah Kahan",
     "product_type": "Vinyl",
     "created_at": "2026-04-02T10:50:33+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -3654,7 +3675,7 @@
     "vendor": "Niall Horan",
     "product_type": "Vinyl",
     "created_at": "2026-03-19T12:41:00+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -3675,7 +3696,7 @@
     "vendor": "ZAYN",
     "product_type": "Vinyl",
     "created_at": "2026-02-05T16:31:57+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW"
@@ -3695,7 +3716,7 @@
     "vendor": "ZAYN",
     "product_type": "Vinyl",
     "created_at": "2026-02-05T16:31:03+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW"
@@ -3715,7 +3736,7 @@
     "vendor": "Troye Sivan",
     "product_type": "CD",
     "created_at": "2025-12-04T19:15:03+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -3736,7 +3757,7 @@
     "vendor": "Wicked Movie Cast, Cynthia Erivo, Ariana Grande",
     "product_type": "Vinyl",
     "created_at": "2025-10-16T13:45:47+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Wicked"
@@ -3756,7 +3777,7 @@
     "vendor": "Aerosmith & YUNGBLUD",
     "product_type": "Vinyl",
     "created_at": "2025-09-17T11:43:40+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Aerosmith",
       "Music",
@@ -3777,7 +3798,7 @@
     "vendor": "HUNTR/X (EJAE, Audrey Nuna, and REI AMI)",
     "product_type": "Vinyl",
     "created_at": "2025-08-22T08:26:03+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KPDH",
       "Music"
@@ -3797,7 +3818,7 @@
     "vendor": "Saja Boys (Andrew Choi, Neckwav, Danny Chung, Kevin Woo, and samUIL Lee)",
     "product_type": "Vinyl",
     "created_at": "2025-08-22T08:20:14+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KPDH",
       "Music"
@@ -3817,7 +3838,7 @@
     "vendor": "Sabrina Carpenter",
     "product_type": "Vinyl",
     "created_at": "2025-06-12T12:47:38+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Sabrina Carpenter"
@@ -3837,7 +3858,7 @@
     "vendor": "YUNGBLUD",
     "product_type": "Vinyl",
     "created_at": "2025-06-11T15:29:48+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -3858,7 +3879,7 @@
     "vendor": "KATSEYE",
     "product_type": "CD",
     "created_at": "2025-05-07T11:51:22+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KATSEYE",
       "Music"
@@ -3878,7 +3899,7 @@
     "vendor": "The Weeknd",
     "product_type": "CD",
     "created_at": "2025-04-16T17:23:10+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "The Weeknd"
@@ -3898,7 +3919,7 @@
     "vendor": "Calum Hood",
     "product_type": "Vinyl",
     "created_at": "2025-04-11T11:48:00+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Calum Hood",
       "Music"
@@ -3910,6 +3931,26 @@
     "available": false,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/ORDERchaosORDER_chaos_CloudyBlueExclusiveLP.jpg?v=1744343848"
   },
+  "51161620709665": {
+    "product_id": 9950677664033,
+    "title": "ORDER chaos ORDER (CD)",
+    "handle": "order-chaos-order-cd",
+    "url": "https://umusic.my/products/order-chaos-order-cd",
+    "vendor": "Calum Hood",
+    "product_type": "CD",
+    "created_at": "2025-04-11T11:49:04+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
+    "tags": [
+      "Calum Hood",
+      "Music"
+    ],
+    "variant_title": null,
+    "sku": "7807636",
+    "price": "100.00",
+    "compare_at_price": null,
+    "available": false,
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/ORDERchaosORDER_CD.jpg?v=1744343501"
+  },
   "50939035091233": {
     "product_id": 9878771106081,
     "title": "GNX Exclusive 180g Vinyl",
@@ -3918,7 +3959,7 @@
     "vendor": "Kendrick Lamar",
     "product_type": "Vinyl",
     "created_at": "2025-02-21T18:58:38+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Kendrick Lamar",
       "Music"
@@ -3938,7 +3979,7 @@
     "vendor": "Kendrick Lamar",
     "product_type": "Vinyl",
     "created_at": "2025-02-21T18:36:37+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Kendrick Lamar",
       "Music"
@@ -3958,7 +3999,7 @@
     "vendor": "Gracie Abrams",
     "product_type": "Vinyl",
     "created_at": "2024-10-18T12:34:55+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Gracie Abrams",
       "Music"
@@ -3978,7 +4019,7 @@
     "vendor": "Gracie Abrams",
     "product_type": "CD",
     "created_at": "2024-06-26T16:20:04+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Gracie Abrams",
       "Music"
@@ -3998,7 +4039,7 @@
     "vendor": "Lana Del Rey",
     "product_type": "Vinyl",
     "created_at": "2024-05-16T10:15:38+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Lana Del Rey",
       "Music"
@@ -4018,7 +4059,7 @@
     "vendor": "Taylor Swift",
     "product_type": "CD",
     "created_at": "2024-05-15T17:48:13+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -4038,7 +4079,7 @@
     "vendor": "Imagine Dragons",
     "product_type": "Vinyl",
     "created_at": "2024-04-22T18:26:06+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Imagine Dragons",
       "Music"
@@ -4058,7 +4099,7 @@
     "vendor": "Ariana Grande",
     "product_type": "CD",
     "created_at": "2024-04-01T23:57:17+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Ariana Grande",
       "Music"
@@ -4070,27 +4111,6 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/eternalsunshineD2CCD_4.jpg?v=1742199097"
   },
-  "53316932501793": {
-    "product_id": 10510794391841,
-    "title": "Glitter 25th Anniversary (Glittering Pink) 2LP",
-    "handle": "glitter-25th-anniversary-glittering-pink-2lp",
-    "url": "https://umusic.my/products/glitter-25th-anniversary-glittering-pink-2lp",
-    "vendor": "Mariah Carey",
-    "product_type": "Vinyl",
-    "created_at": "2026-08-20T11:42:52+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
-    "tags": [
-      "Mariah Carey",
-      "Music",
-      "Pre-Order"
-    ],
-    "variant_title": null,
-    "sku": "6124627",
-    "price": "250.00",
-    "compare_at_price": null,
-    "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/MariahCarey-Glitter25thAnniversary_GlitteringPink_2LP.jpg?v=1787197472"
-  },
   "52881888149793": {
     "product_id": 10381361447201,
     "title": "Day and Night - CD",
@@ -4099,7 +4119,7 @@
     "vendor": "Carly Rae Jepsen",
     "product_type": "CD",
     "created_at": "2026-06-23T11:00:38+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Carly Rae Jepsen",
       "Music",
@@ -4120,7 +4140,7 @@
     "vendor": "Carly Rae Jepsen",
     "product_type": "CD",
     "created_at": "2026-06-23T10:58:57+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Carly Rae Jepsen",
       "Music",
@@ -4141,7 +4161,7 @@
     "vendor": "SIENNA SPIRO",
     "product_type": "Vinyl",
     "created_at": "2026-06-22T23:40:20+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -4162,7 +4182,7 @@
     "vendor": "Maroon 5",
     "product_type": "Vinyl",
     "created_at": "2026-05-27T21:29:39+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Maroon 5",
       "Music",
@@ -4183,7 +4203,7 @@
     "vendor": "KATSEYE",
     "product_type": "CD",
     "created_at": "2026-04-15T20:50:39+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KATSEYE",
       "Music",
@@ -4204,7 +4224,7 @@
     "vendor": "Billie Eilish",
     "product_type": "CD",
     "created_at": "2026-04-02T12:01:06+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Billie Eilish",
       "Music"
@@ -4224,7 +4244,7 @@
     "vendor": "Niall Horan",
     "product_type": "Vinyl",
     "created_at": "2026-03-19T12:40:01+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -4245,7 +4265,7 @@
     "vendor": "The Pussycat Dolls",
     "product_type": "Vinyl",
     "created_at": "2026-03-12T12:28:48+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -4266,7 +4286,7 @@
     "vendor": "ZAYN",
     "product_type": "Vinyl",
     "created_at": "2026-02-14T12:13:50+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW"
@@ -4286,7 +4306,7 @@
     "vendor": "SIENNA SPIRO",
     "product_type": "Vinyl",
     "created_at": "2026-02-12T11:02:07+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -4307,7 +4327,7 @@
     "vendor": "Ernie Zakri",
     "product_type": "Vinyl",
     "created_at": "2025-12-04T18:07:59+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Ernie Zakri",
       "Music",
@@ -4328,7 +4348,7 @@
     "vendor": "Wicked Movie Cast, Cynthia Erivo, Ariana Grande",
     "product_type": "CD",
     "created_at": "2025-11-12T10:28:47+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Wicked"
@@ -4348,7 +4368,7 @@
     "vendor": "Justin Bieber",
     "product_type": "CD",
     "created_at": "2025-10-30T13:08:46+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Justin Bieber",
       "Music"
@@ -4368,7 +4388,7 @@
     "vendor": "Justin Bieber",
     "product_type": "CD",
     "created_at": "2025-10-30T13:09:42+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Justin Bieber",
       "Music"
@@ -4388,7 +4408,7 @@
     "vendor": "Justin Bieber",
     "product_type": "CD",
     "created_at": "2025-10-30T13:02:36+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Justin Bieber",
       "Music"
@@ -4408,7 +4428,7 @@
     "vendor": "Lewis Capaldi",
     "product_type": "Vinyl",
     "created_at": "2025-08-08T07:55:39+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Lewis Capaldi",
       "Music"
@@ -4428,7 +4448,7 @@
     "vendor": "Halsey",
     "product_type": "Vinyl",
     "created_at": "2025-08-01T15:31:20+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Halsey",
       "Music"
@@ -4448,7 +4468,7 @@
     "vendor": "Halsey",
     "product_type": "Vinyl",
     "created_at": "2025-08-01T15:30:25+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Halsey",
       "Music"
@@ -4468,7 +4488,7 @@
     "vendor": "Halsey",
     "product_type": "Vinyl",
     "created_at": "2025-08-01T15:29:23+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Halsey",
       "Music"
@@ -4488,7 +4508,7 @@
     "vendor": "Mark Keali'i Ho'omalu, Iam Tongi, Dan Romer",
     "product_type": "Vinyl",
     "created_at": "2025-06-18T17:01:36+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Disney",
       "Music"
@@ -4508,7 +4528,7 @@
     "vendor": "Conan Gray",
     "product_type": "CD",
     "created_at": "2025-06-12T18:02:44+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Conan Gray",
       "Music"
@@ -4520,26 +4540,6 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/WishboneCD.jpg?v=1785824360"
   },
-  "51161620709665": {
-    "product_id": 9950677664033,
-    "title": "ORDER chaos ORDER (CD)",
-    "handle": "order-chaos-order-cd",
-    "url": "https://umusic.my/products/order-chaos-order-cd",
-    "vendor": "Calum Hood",
-    "product_type": "CD",
-    "created_at": "2025-04-11T11:49:04+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
-    "tags": [
-      "Calum Hood",
-      "Music"
-    ],
-    "variant_title": null,
-    "sku": "7807636",
-    "price": "100.00",
-    "compare_at_price": null,
-    "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/ORDERchaosORDER_CD.jpg?v=1744343501"
-  },
   "50942524358945": {
     "product_id": 9880126947617,
     "title": "I Said I Love You First - Alt Cover Exclusive Peach Vinyl",
@@ -4548,7 +4548,7 @@
     "vendor": "Selena Gomez, benny blanco",
     "product_type": "Vinyl",
     "created_at": "2025-02-22T18:06:43+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -4569,7 +4569,7 @@
     "vendor": "Kendrick Lamar",
     "product_type": "Vinyl",
     "created_at": "2025-02-21T18:56:32+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Kendrick Lamar",
       "Music"
@@ -4589,7 +4589,7 @@
     "vendor": "Kendrick Lamar",
     "product_type": "Vinyl",
     "created_at": "2025-02-21T18:35:50+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Kendrick Lamar",
       "Music"
@@ -4609,7 +4609,7 @@
     "vendor": "Shawn Mendes",
     "product_type": "Vinyl",
     "created_at": "2024-10-11T11:21:49+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -4630,7 +4630,7 @@
     "vendor": "Taylor Swift",
     "product_type": "CD",
     "created_at": "2024-05-15T16:59:40+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -4650,7 +4650,7 @@
     "vendor": "The Beatles",
     "product_type": "CD",
     "created_at": "2024-05-08T17:38:01+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "The Beatles"
@@ -4670,7 +4670,7 @@
     "vendor": "SIENNA SPIRO",
     "product_type": "Vinyl",
     "created_at": "2026-10-16T00:29:01+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Pre-Order",
@@ -4691,7 +4691,7 @@
     "vendor": "Olivia Rodrigo",
     "product_type": "Vinyl",
     "created_at": "2026-10-09T11:19:50+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Olivia Rodrigo",
@@ -4712,7 +4712,7 @@
     "vendor": "Olivia Rodrigo",
     "product_type": "Vinyl",
     "created_at": "2026-10-09T10:56:51+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Olivia Rodrigo",
@@ -4733,7 +4733,7 @@
     "vendor": "Conan Gray",
     "product_type": "Vinyl",
     "created_at": "2026-08-04T18:15:48+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Conan Gray",
       "Music",
@@ -4754,7 +4754,7 @@
     "vendor": "Sam Smith",
     "product_type": "CD",
     "created_at": "2026-07-13T22:02:28+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "Pre-Order",
@@ -4775,7 +4775,7 @@
     "vendor": "Carly Rae Jepsen",
     "product_type": "Vinyl",
     "created_at": "2026-06-23T10:57:47+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Carly Rae Jepsen",
       "Music",
@@ -4796,7 +4796,7 @@
     "vendor": "December 10",
     "product_type": "CD",
     "created_at": "2026-06-10T18:29:38+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "December 10",
       "Music",
@@ -4817,7 +4817,7 @@
     "vendor": "Ellie Goulding",
     "product_type": "CD",
     "created_at": "2026-06-02T21:37:43+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Ellie Goulding",
       "Music",
@@ -4838,7 +4838,7 @@
     "vendor": "Gracie Abrams",
     "product_type": "Vinyl",
     "created_at": "2026-05-11T23:55:09+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Gracie Abrams",
       "Music",
@@ -4859,7 +4859,7 @@
     "vendor": "Gracie Abrams",
     "product_type": "CD",
     "created_at": "2026-05-11T23:51:26+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Gracie Abrams",
       "Music",
@@ -4880,7 +4880,7 @@
     "vendor": "Lady Gaga",
     "product_type": "Vinyl",
     "created_at": "2026-05-08T16:42:59+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Lady Gaga",
       "Music"
@@ -4900,7 +4900,7 @@
     "vendor": "Ariana Grande",
     "product_type": "Vinyl",
     "created_at": "2026-04-28T14:50:45+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Ariana Grande",
       "Music"
@@ -4920,7 +4920,7 @@
     "vendor": "KATSEYE",
     "product_type": "CD",
     "created_at": "2026-04-15T20:47:16+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KATSEYE",
       "Music",
@@ -4941,7 +4941,7 @@
     "vendor": "John Williams",
     "product_type": "Vinyl",
     "created_at": "2026-04-14T16:22:28+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Disney",
       "Music",
@@ -4962,7 +4962,7 @@
     "vendor": "Niall Horan",
     "product_type": "Vinyl",
     "created_at": "2026-03-19T12:39:15+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -4983,7 +4983,7 @@
     "vendor": "Noah Kahan",
     "product_type": "Vinyl",
     "created_at": "2026-02-19T09:02:35+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -5004,7 +5004,7 @@
     "vendor": "Fujii Kaze",
     "product_type": "CD",
     "created_at": "2026-02-10T14:40:16+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Fujii Kaze",
       "Music",
@@ -5025,7 +5025,7 @@
     "vendor": "Fujii Kaze",
     "product_type": "CD",
     "created_at": "2026-02-10T14:39:37+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Fujii Kaze",
       "Music",
@@ -5046,7 +5046,7 @@
     "vendor": "Fujii Kaze",
     "product_type": "CD",
     "created_at": "2026-02-10T14:38:53+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Fujii Kaze",
       "Music",
@@ -5067,7 +5067,7 @@
     "vendor": "Olivia Rodrigo",
     "product_type": "Vinyl",
     "created_at": "2026-01-08T14:38:17+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -5088,7 +5088,7 @@
     "vendor": "KPop Demon Hunters Cast, HUNTR/X, Saja Boys",
     "product_type": "Vinyl",
     "created_at": "2025-12-19T09:33:43+08:00",
-    "updated_at": "2026-12-05T16:52:13+08:00",
+    "updated_at": "2026-12-09T20:27:00+08:00",
     "tags": [
       "KPDH",
       "Music",
@@ -5109,7 +5109,7 @@
     "vendor": "Justin Bieber",
     "product_type": "CD",
     "created_at": "2025-10-30T13:06:59+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Justin Bieber",
       "Music"
@@ -5129,7 +5129,7 @@
     "vendor": "Justin Bieber",
     "product_type": "CD",
     "created_at": "2025-10-30T12:26:59+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Justin Bieber",
       "Music"
@@ -5149,7 +5149,7 @@
     "vendor": "Lewis Capaldi",
     "product_type": "Vinyl",
     "created_at": "2025-10-24T12:55:13+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Lewis Capaldi",
       "Music",
@@ -5170,7 +5170,7 @@
     "vendor": "Rumi and Jinu (EJAE and Andrew Choi)",
     "product_type": "Vinyl",
     "created_at": "2025-09-05T18:04:27+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "KPDH",
       "Music"
@@ -5190,7 +5190,7 @@
     "vendor": "HUNTR/X (EJAE, Audrey Nuna, and REI AMI)",
     "product_type": "Vinyl",
     "created_at": "2025-09-05T17:46:57+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "KPDH",
       "Music"
@@ -5210,7 +5210,7 @@
     "vendor": "Rihanna",
     "product_type": "Vinyl",
     "created_at": "2025-09-02T16:25:19+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Rihanna"
@@ -5230,7 +5230,7 @@
     "vendor": "Nine Inch Nails",
     "product_type": "CD",
     "created_at": "2025-08-06T16:20:29+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NIN",
@@ -5251,7 +5251,7 @@
     "vendor": "Conan Gray",
     "product_type": "Vinyl",
     "created_at": "2025-06-12T18:05:38+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Conan Gray",
       "Music"
@@ -5271,7 +5271,7 @@
     "vendor": "Lorde",
     "product_type": "Vinyl",
     "created_at": "2025-06-11T17:43:37+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Lorde",
       "Music"
@@ -5291,7 +5291,7 @@
     "vendor": "KATSEYE",
     "product_type": "Vinyl",
     "created_at": "2025-05-07T11:49:00+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "KATSEYE",
       "Music"
@@ -5311,7 +5311,7 @@
     "vendor": "Jonas Brothers",
     "product_type": "CD",
     "created_at": "2025-04-17T15:35:37+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Joe Jonas",
       "Jonas Brothers",
@@ -5334,7 +5334,7 @@
     "vendor": "Calum Scott",
     "product_type": "Vinyl",
     "created_at": "2025-04-17T13:07:19+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Calum Scott",
       "Music"
@@ -5354,7 +5354,7 @@
     "vendor": "Calum Hood",
     "product_type": "Vinyl",
     "created_at": "2025-04-11T11:46:32+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Calum Hood",
       "Music"
@@ -5374,7 +5374,7 @@
     "vendor": "Kendrick Lamar",
     "product_type": "CD",
     "created_at": "2025-02-21T18:55:33+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Kendrick Lamar",
       "Music"
@@ -5394,7 +5394,7 @@
     "vendor": "Sabrina Carpenter",
     "product_type": "Vinyl",
     "created_at": "2024-09-23T16:41:48+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -5415,7 +5415,7 @@
     "vendor": "Post Malone",
     "product_type": "Vinyl",
     "created_at": "2024-09-13T14:54:45+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Post Malone"
@@ -5435,7 +5435,7 @@
     "vendor": "The Beatles",
     "product_type": "Vinyl",
     "created_at": "2024-09-12T19:31:16+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Beatles"
@@ -5455,7 +5455,7 @@
     "vendor": "Sam Smith",
     "product_type": "Vinyl",
     "created_at": "2024-09-11T12:20:57+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Sam Smith"
@@ -5475,7 +5475,7 @@
     "vendor": "Sam Smith",
     "product_type": "Vinyl",
     "created_at": "2024-09-11T12:08:51+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Sam Smith"
@@ -5495,7 +5495,7 @@
     "vendor": "Taylor Swift",
     "product_type": "CD",
     "created_at": "2024-05-15T17:59:52+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -5515,7 +5515,7 @@
     "vendor": "The Beatles",
     "product_type": "Vinyl",
     "created_at": "2024-05-08T17:24:40+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Beatles"
@@ -5535,7 +5535,7 @@
     "vendor": "Metallica",
     "product_type": "Vinyl",
     "created_at": "2024-03-14T14:14:25+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Metallica",
       "Music"
@@ -5555,7 +5555,7 @@
     "vendor": "Metallica",
     "product_type": "Vinyl",
     "created_at": "2024-03-14T13:31:34+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Metallica",
       "Music"
@@ -5567,6 +5567,27 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/ElectricBlue.jpg?v=1710394358"
   },
+  "54187316511009": {
+    "product_id": 10633085944097,
+    "title": "\"MISS ME\" 7 Inch Vinyl",
+    "handle": "miss-me-7-inch-vinyl",
+    "url": "https://umusic.my/products/miss-me-7-inch-vinyl",
+    "vendor": "keshi",
+    "product_type": "Vinyl",
+    "created_at": "2026-10-28T07:55:29+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
+    "tags": [
+      "keshi",
+      "Music",
+      "Pre-Order"
+    ],
+    "variant_title": null,
+    "sku": "6175001",
+    "price": "80.00",
+    "compare_at_price": null,
+    "available": true,
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/missme-7inchsingle.jpg?v=1793145427"
+  },
   "53798787842337": {
     "product_id": 10590519197985,
     "title": "Visitor (Deluxe Unplugged) 180g Black Vinyl",
@@ -5575,7 +5596,7 @@
     "vendor": "SIENNA SPIRO",
     "product_type": "Vinyl",
     "created_at": "2026-10-16T00:26:42+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Pre-Order",
@@ -5596,7 +5617,7 @@
     "vendor": "SIENNA SPIRO",
     "product_type": "Cassette",
     "created_at": "2026-10-16T00:25:00+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Pre-Order",
@@ -5617,7 +5638,7 @@
     "vendor": "Troye Sivan",
     "product_type": "CD",
     "created_at": "2026-08-13T19:12:34+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Pre-Order",
@@ -5638,7 +5659,7 @@
     "vendor": "Troye Sivan",
     "product_type": "CD",
     "created_at": "2026-08-13T19:03:48+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Pre-Order",
@@ -5659,7 +5680,7 @@
     "vendor": "Gracie Abrams",
     "product_type": "Vinyl",
     "created_at": "2026-07-13T21:43:24+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Gracie Abrams",
       "Music",
@@ -5680,7 +5701,7 @@
     "vendor": "December 10",
     "product_type": "CD",
     "created_at": "2026-06-10T18:27:20+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "December 10",
       "Music",
@@ -5701,7 +5722,7 @@
     "vendor": "December 10",
     "product_type": "Vinyl",
     "created_at": "2026-06-10T18:25:14+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "December 10",
       "Music",
@@ -5722,7 +5743,7 @@
     "vendor": "Ellie Goulding",
     "product_type": "Vinyl",
     "created_at": "2026-06-02T21:44:32+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Ellie Goulding",
       "Music",
@@ -5743,7 +5764,7 @@
     "vendor": "Selena Gomez",
     "product_type": "Vinyl",
     "created_at": "2026-05-29T22:03:22+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -5764,7 +5785,7 @@
     "vendor": "Maroon 5",
     "product_type": "Vinyl",
     "created_at": "2026-05-21T23:57:36+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Maroon 5",
       "Music",
@@ -5785,7 +5806,7 @@
     "vendor": "Lady Gaga",
     "product_type": "Vinyl",
     "created_at": "2026-05-08T16:58:19+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Lady Gaga",
       "Music"
@@ -5805,7 +5826,7 @@
     "vendor": "Lady Gaga",
     "product_type": "CD",
     "created_at": "2026-05-08T16:40:53+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Lady Gaga",
       "Music"
@@ -5825,7 +5846,7 @@
     "vendor": "Lady Gaga",
     "product_type": "CD",
     "created_at": "2026-05-08T16:40:09+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Lady Gaga",
       "Music"
@@ -5845,7 +5866,7 @@
     "vendor": "KATSEYE",
     "product_type": "CD",
     "created_at": "2026-04-15T20:38:15+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "KATSEYE",
       "Music",
@@ -5866,7 +5887,7 @@
     "vendor": "KATSEYE",
     "product_type": "CD",
     "created_at": "2026-04-15T20:36:57+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "KATSEYE",
       "Music",
@@ -5887,7 +5908,7 @@
     "vendor": "KATSEYE",
     "product_type": "Vinyl",
     "created_at": "2026-04-15T20:34:14+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "KATSEYE",
       "Music",
@@ -5908,7 +5929,7 @@
     "vendor": "The Pussycat Dolls",
     "product_type": "CD",
     "created_at": "2026-03-12T12:27:25+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -5929,7 +5950,7 @@
     "vendor": "The Pussycat Dolls",
     "product_type": "Vinyl",
     "created_at": "2026-03-12T12:23:07+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -5950,7 +5971,7 @@
     "vendor": "ZAYN",
     "product_type": "CD",
     "created_at": "2026-02-05T16:32:47+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW"
@@ -5970,7 +5991,7 @@
     "vendor": "Nick Jonas",
     "product_type": "CD",
     "created_at": "2025-12-01T22:37:44+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Jonas Brothers",
       "Music",
@@ -5992,7 +6013,7 @@
     "vendor": "Lewis Capaldi",
     "product_type": "CD",
     "created_at": "2025-10-24T12:55:47+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Lewis Capaldi",
       "Music",
@@ -6013,7 +6034,7 @@
     "vendor": "Rihanna",
     "product_type": "Vinyl",
     "created_at": "2025-09-02T16:16:52+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Rihanna"
@@ -6033,7 +6054,7 @@
     "vendor": "Rihanna",
     "product_type": "Vinyl",
     "created_at": "2025-09-02T16:12:34+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Rihanna"
@@ -6053,7 +6074,7 @@
     "vendor": "Rihanna",
     "product_type": "Vinyl",
     "created_at": "2025-09-02T15:39:05+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Rihanna"
@@ -6073,7 +6094,7 @@
     "vendor": "Nine Inch Nails",
     "product_type": "CD",
     "created_at": "2025-08-06T16:36:38+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NIN",
@@ -6094,7 +6115,7 @@
     "vendor": "Joe Jonas",
     "product_type": "Vinyl",
     "created_at": "2025-08-04T10:45:48+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Joe Jonas",
       "Jonas Brothers",
@@ -6115,7 +6136,7 @@
     "vendor": "Maroon 5",
     "product_type": "Vinyl",
     "created_at": "2025-06-25T15:47:53+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Maroon 5",
       "Music"
@@ -6135,7 +6156,7 @@
     "vendor": "Maroon 5",
     "product_type": "CD",
     "created_at": "2025-06-25T15:48:48+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Maroon 5",
       "Music"
@@ -6155,7 +6176,7 @@
     "vendor": "mgk",
     "product_type": "Vinyl",
     "created_at": "2025-06-13T16:13:09+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "mgk",
@@ -6176,7 +6197,7 @@
     "vendor": "mgk",
     "product_type": "Vinyl",
     "created_at": "2025-06-13T16:12:33+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "mgk",
@@ -6197,7 +6218,7 @@
     "vendor": "mgk",
     "product_type": "CD",
     "created_at": "2025-06-13T16:11:26+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "mgk",
@@ -6218,7 +6239,7 @@
     "vendor": "Fujii Kaze",
     "product_type": "CD",
     "created_at": "2025-06-13T08:15:26+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music"
     ],
@@ -6237,7 +6258,7 @@
     "vendor": "Lorde",
     "product_type": "CD",
     "created_at": "2025-06-11T15:55:26+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Lorde",
       "Music"
@@ -6257,7 +6278,7 @@
     "vendor": "YUNGBLUD",
     "product_type": "CD",
     "created_at": "2025-06-11T15:28:55+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -6278,7 +6299,7 @@
     "vendor": "Chappell Roan",
     "product_type": "Vinyl",
     "created_at": "2025-05-19T15:11:54+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Chappell Roan",
       "Music"
@@ -6298,7 +6319,7 @@
     "vendor": "Chappell Roan",
     "product_type": "Vinyl",
     "created_at": "2025-05-19T15:01:46+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Chappell Roan",
       "Music"
@@ -6318,7 +6339,7 @@
     "vendor": "Doechii",
     "product_type": "Vinyl",
     "created_at": "2025-04-19T18:50:02+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Doechii",
       "Music"
@@ -6338,7 +6359,7 @@
     "vendor": "Jonas Brothers",
     "product_type": "Vinyl",
     "created_at": "2025-04-17T15:36:38+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Joe Jonas",
       "Jonas Brothers",
@@ -6361,7 +6382,7 @@
     "vendor": "Sabrina Carpenter",
     "product_type": "Vinyl",
     "created_at": "2024-11-11T18:45:02+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Sabrina Carpenter"
@@ -6381,7 +6402,7 @@
     "vendor": "Sabrina Carpenter",
     "product_type": "Vinyl",
     "created_at": "2024-11-11T18:46:47+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Sabrina Carpenter"
@@ -6401,7 +6422,7 @@
     "vendor": "Hozier",
     "product_type": "Vinyl",
     "created_at": "2024-11-11T18:43:07+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Hozier",
       "Music"
@@ -6421,7 +6442,7 @@
     "vendor": "Hozier",
     "product_type": "CD",
     "created_at": "2024-11-11T18:40:41+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Hozier",
       "Music"
@@ -6441,7 +6462,7 @@
     "vendor": "Hozier",
     "product_type": "Vinyl",
     "created_at": "2024-10-17T16:27:28+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Hozier",
       "Music"
@@ -6461,7 +6482,7 @@
     "vendor": "FINNEAS",
     "product_type": "Vinyl",
     "created_at": "2024-10-10T12:14:49+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "FINNEAS",
@@ -6482,7 +6503,7 @@
     "vendor": "The Beatles",
     "product_type": "Vinyl",
     "created_at": "2024-09-12T19:40:09+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Beatles"
@@ -6502,7 +6523,7 @@
     "vendor": "Justin Bieber",
     "product_type": "CD",
     "created_at": "2024-09-11T17:50:59+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Justin Bieber",
       "Music"
@@ -6522,7 +6543,7 @@
     "vendor": "Sam Smith",
     "product_type": "CD",
     "created_at": "2024-09-11T12:22:15+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Sam Smith"
@@ -6542,7 +6563,7 @@
     "vendor": "Sam Smith",
     "product_type": "CD",
     "created_at": "2024-09-11T12:13:01+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Sam Smith"
@@ -6562,7 +6583,7 @@
     "vendor": "Post Malone",
     "product_type": "Vinyl",
     "created_at": "2024-06-27T17:21:16+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Post Malone"
@@ -6582,7 +6603,7 @@
     "vendor": "Camila Cabello",
     "product_type": "Vinyl",
     "created_at": "2024-06-26T16:37:46+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "Camila Cabello",
@@ -6603,7 +6624,7 @@
     "vendor": "Camila Cabello",
     "product_type": "Vinyl",
     "created_at": "2024-06-26T16:35:55+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "Camila Cabello",
@@ -6616,6 +6637,26 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/Standard-Sky-Blue-Vinyl.jpg?v=1719392901"
   },
+  "49013737095457": {
+    "product_id": 9345669005601,
+    "title": "Blue Banisters Exclusive CD #1",
+    "handle": "blue-banister-d2c-cd1",
+    "url": "https://umusic.my/products/blue-banister-d2c-cd1",
+    "vendor": "Lana Del Rey",
+    "product_type": "CD",
+    "created_at": "2024-05-16T10:34:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
+    "tags": [
+      "Lana Del Rey",
+      "Music"
+    ],
+    "variant_title": null,
+    "sku": "3874147",
+    "price": "70.00",
+    "compare_at_price": null,
+    "available": true,
+    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/BlueBanisterD2CCD_1.jpg?v=1715827174"
+  },
   "48941174751521": {
     "product_id": 9322261872929,
     "title": "The Beatles 1962-1966 & The Beatles 1967-1970 (2023 Edition) Limited Edition 6LP Colour Red & Blue Albums",
@@ -6624,7 +6665,7 @@
     "vendor": "The Beatles",
     "product_type": "Vinyl",
     "created_at": "2024-05-08T17:39:07+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Beatles"
@@ -6644,7 +6685,7 @@
     "vendor": "The Beatles",
     "product_type": "CD",
     "created_at": "2024-05-08T16:39:19+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Beatles"
@@ -6664,7 +6705,7 @@
     "vendor": "Katy Perry",
     "product_type": "Vinyl",
     "created_at": "2024-05-09T15:24:10+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Katy Perry",
       "Music"
@@ -6684,7 +6725,7 @@
     "vendor": "Katy Perry",
     "product_type": "Vinyl",
     "created_at": "2024-05-09T15:21:25+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Katy Perry",
       "Music"
@@ -6704,7 +6745,7 @@
     "vendor": "Imagine Dragons",
     "product_type": "Vinyl",
     "created_at": "2024-05-06T17:33:49+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Imagine Dragons",
       "Music"
@@ -6724,7 +6765,7 @@
     "vendor": "Troye Sivan",
     "product_type": "CD",
     "created_at": "2024-04-24T02:03:24+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -6745,7 +6786,7 @@
     "vendor": "Troye Sivan",
     "product_type": "CD",
     "created_at": "2024-04-24T02:04:28+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -6766,7 +6807,7 @@
     "vendor": "ZAYN",
     "product_type": "Vinyl",
     "created_at": "2024-04-02T13:06:11+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music"
     ],
@@ -6785,7 +6826,7 @@
     "vendor": "ZAYN",
     "product_type": "CD",
     "created_at": "2024-04-02T12:43:53+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music"
     ],
@@ -6804,7 +6845,7 @@
     "vendor": "Metallica",
     "product_type": "Vinyl",
     "created_at": "2024-03-14T14:41:12+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Metallica",
       "Music"
@@ -6824,7 +6865,7 @@
     "vendor": "Metallica",
     "product_type": "Vinyl",
     "created_at": "2024-03-14T14:24:55+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Metallica",
       "Music"
@@ -6844,7 +6885,7 @@
     "vendor": "Metallica",
     "product_type": "Vinyl",
     "created_at": "2024-03-14T14:00:29+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Metallica",
       "Music"
@@ -6864,7 +6905,7 @@
     "vendor": "Metallica",
     "product_type": "Vinyl",
     "created_at": "2024-03-14T12:50:20+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Metallica",
       "Music"
@@ -6876,27 +6917,6 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/JumpInTheFireEngineRed.jpg?v=1710391909"
   },
-  "54187316511009": {
-    "product_id": 10633085944097,
-    "title": "\"MISS ME\" 7 Inch Vinyl",
-    "handle": "miss-me-7-inch-vinyl",
-    "url": "https://umusic.my/products/miss-me-7-inch-vinyl",
-    "vendor": "keshi",
-    "product_type": "Vinyl",
-    "created_at": "2026-10-28T07:55:29+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
-    "tags": [
-      "keshi",
-      "Music",
-      "Pre-Order"
-    ],
-    "variant_title": null,
-    "sku": "6175001",
-    "price": "80.00",
-    "compare_at_price": null,
-    "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/missme-7inchsingle.jpg?v=1793145427"
-  },
   "53316840456481": {
     "product_id": 10510794326305,
     "title": "Glitter 25th Anniversary (Midnight Purple) 2LP",
@@ -6905,7 +6925,7 @@
     "vendor": "Mariah Carey",
     "product_type": "Vinyl",
     "created_at": "2026-08-20T11:42:00+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Mariah Carey",
       "Music",
@@ -6926,7 +6946,7 @@
     "vendor": "Troye Sivan",
     "product_type": "Vinyl",
     "created_at": "2026-08-13T19:08:05+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Pre-Order",
@@ -6947,7 +6967,7 @@
     "vendor": "Jay Chou",
     "product_type": "Vinyl",
     "created_at": "2026-07-06T11:06:34+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Jay Chou",
       "Music",
@@ -6968,7 +6988,7 @@
     "vendor": "Carly Rae Jepsen",
     "product_type": "Vinyl",
     "created_at": "2026-06-23T10:59:47+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Carly Rae Jepsen",
       "Music",
@@ -6989,7 +7009,7 @@
     "vendor": "Sam Smith",
     "product_type": "Vinyl",
     "created_at": "2026-06-19T09:07:24+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Pre-Order",
@@ -7010,7 +7030,7 @@
     "vendor": "Sam Smith",
     "product_type": "CD",
     "created_at": "2026-06-19T09:06:45+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Pre-Order",
@@ -7031,7 +7051,7 @@
     "vendor": "December 10",
     "product_type": "Vinyl",
     "created_at": "2026-06-10T18:26:24+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "December 10",
       "Music",
@@ -7052,7 +7072,7 @@
     "vendor": "Ellie Goulding",
     "product_type": "Vinyl",
     "created_at": "2026-06-02T21:42:56+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Ellie Goulding",
       "Music",
@@ -7073,7 +7093,7 @@
     "vendor": "Maroon 5",
     "product_type": "Vinyl",
     "created_at": "2026-05-27T21:26:26+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Maroon 5",
       "Music",
@@ -7094,7 +7114,7 @@
     "vendor": "Maroon 5",
     "product_type": "Vinyl",
     "created_at": "2026-05-21T23:57:02+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Maroon 5",
       "Music",
@@ -7115,7 +7135,7 @@
     "vendor": "Maroon 5",
     "product_type": "Vinyl",
     "created_at": "2026-05-21T23:38:56+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Maroon 5",
       "Music",
@@ -7136,7 +7156,7 @@
     "vendor": "KPop Demon Hunters Cast, HUNTR/X, Saja Boys",
     "product_type": "Vinyl",
     "created_at": "2026-05-19T16:54:10+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "KPDH",
       "Music",
@@ -7157,7 +7177,7 @@
     "vendor": "KPop Demon Hunters Cast, HUNTR/X, Saja Boys",
     "product_type": "CD",
     "created_at": "2026-05-19T16:53:01+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "KPDH",
       "Music",
@@ -7178,7 +7198,7 @@
     "vendor": "Gracie Abrams",
     "product_type": "Cassette",
     "created_at": "2026-05-11T23:57:50+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Gracie Abrams",
       "Music",
@@ -7199,7 +7219,7 @@
     "vendor": "Gracie Abrams",
     "product_type": "Cassette",
     "created_at": "2026-05-11T23:57:00+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Gracie Abrams",
       "Music",
@@ -7220,7 +7240,7 @@
     "vendor": "Lady Gaga",
     "product_type": "CD",
     "created_at": "2026-05-08T16:41:40+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Lady Gaga",
       "Music"
@@ -7240,7 +7260,7 @@
     "vendor": "Noah Kahan",
     "product_type": "Vinyl",
     "created_at": "2026-05-07T18:15:36+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -7261,7 +7281,7 @@
     "vendor": "Noah Kahan",
     "product_type": "CD",
     "created_at": "2026-05-07T18:14:58+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -7282,7 +7302,7 @@
     "vendor": "Noah Kahan",
     "product_type": "Vinyl",
     "created_at": "2026-05-07T18:13:33+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -7303,7 +7323,7 @@
     "vendor": "Noah Kahan",
     "product_type": "Vinyl",
     "created_at": "2026-05-07T18:12:13+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -7324,7 +7344,7 @@
     "vendor": "Noah Kahan",
     "product_type": "Vinyl",
     "created_at": "2026-05-07T18:10:57+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -7345,7 +7365,7 @@
     "vendor": "Noah Kahan",
     "product_type": "CD",
     "created_at": "2026-05-07T18:09:57+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -7366,7 +7386,7 @@
     "vendor": "Noah Kahan",
     "product_type": "Vinyl",
     "created_at": "2026-05-07T18:09:17+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -7387,7 +7407,7 @@
     "vendor": "FLO",
     "product_type": "Vinyl",
     "created_at": "2026-05-07T17:44:21+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "FLO",
       "Music",
@@ -7408,7 +7428,7 @@
     "vendor": "FLO",
     "product_type": "CD",
     "created_at": "2026-05-07T17:43:28+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "FLO",
       "Music",
@@ -7429,7 +7449,7 @@
     "vendor": "Rolling Stones",
     "product_type": "Vinyl",
     "created_at": "2026-05-06T15:38:55+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -7450,7 +7470,7 @@
     "vendor": "Rolling Stones",
     "product_type": "Vinyl",
     "created_at": "2026-05-06T15:37:46+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -7471,7 +7491,7 @@
     "vendor": "Rolling Stones",
     "product_type": "CD",
     "created_at": "2026-05-06T15:34:08+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -7492,7 +7512,7 @@
     "vendor": "Rolling Stones",
     "product_type": "CD",
     "created_at": "2026-05-06T14:06:33+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Rolling Stones"
@@ -7512,7 +7532,7 @@
     "vendor": "Rolling Stones",
     "product_type": "Vinyl",
     "created_at": "2026-05-06T14:05:47+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Rolling Stones"
@@ -7532,7 +7552,7 @@
     "vendor": "Rolling Stones",
     "product_type": "CD",
     "created_at": "2026-05-06T14:04:49+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Rolling Stones"
@@ -7552,7 +7572,7 @@
     "vendor": "Rolling Stones",
     "product_type": "CD+Blu-ray",
     "created_at": "2026-05-06T14:02:06+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Rolling Stones"
@@ -7572,7 +7592,7 @@
     "vendor": "Rolling Stones",
     "product_type": "Vinyl",
     "created_at": "2026-05-06T14:00:19+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Rolling Stones"
@@ -7592,7 +7612,7 @@
     "vendor": "Rolling Stones",
     "product_type": "Vinyl",
     "created_at": "2026-05-06T13:59:37+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Rolling Stones"
@@ -7612,7 +7632,7 @@
     "vendor": "Rolling Stones",
     "product_type": "Vinyl",
     "created_at": "2026-05-06T12:36:00+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Rolling Stones"
@@ -7632,7 +7652,7 @@
     "vendor": "Rolling Stones",
     "product_type": "Vinyl",
     "created_at": "2026-05-06T12:35:12+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Rolling Stones"
@@ -7652,7 +7672,7 @@
     "vendor": "Rolling Stones",
     "product_type": "CD",
     "created_at": "2026-05-06T12:34:18+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Rolling Stones"
@@ -7672,7 +7692,7 @@
     "vendor": "Rolling Stones",
     "product_type": "Vinyl",
     "created_at": "2026-05-06T12:16:46+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Rolling Stones"
@@ -7692,7 +7712,7 @@
     "vendor": "Rolling Stones",
     "product_type": "CD",
     "created_at": "2026-05-06T12:15:47+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Rolling Stones"
@@ -7712,7 +7732,7 @@
     "vendor": "Rolling Stones",
     "product_type": "CD+Blu-ray",
     "created_at": "2026-05-06T12:06:31+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Rolling Stones"
@@ -7732,7 +7752,7 @@
     "vendor": "Rolling Stones",
     "product_type": "CD+DVD",
     "created_at": "2026-05-06T11:57:55+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Rolling Stones"
@@ -7752,7 +7772,7 @@
     "vendor": "Rolling Stones",
     "product_type": "Vinyl",
     "created_at": "2026-05-06T11:41:20+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Rolling Stones"
@@ -7772,7 +7792,7 @@
     "vendor": "KATSEYE",
     "product_type": "CD",
     "created_at": "2026-04-15T20:46:20+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "KATSEYE",
       "Music",
@@ -7793,7 +7813,7 @@
     "vendor": "KATSEYE",
     "product_type": "CD",
     "created_at": "2026-04-15T20:40:53+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "KATSEYE",
       "Music",
@@ -7814,7 +7834,7 @@
     "vendor": "KATSEYE",
     "product_type": "CD",
     "created_at": "2026-04-15T20:39:36+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "KATSEYE",
       "Music",
@@ -7835,7 +7855,7 @@
     "vendor": "Maroon 5",
     "product_type": "Vinyl",
     "created_at": "2026-04-13T12:44:37+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Maroon 5",
       "Music",
@@ -7856,7 +7876,7 @@
     "vendor": "Maroon 5",
     "product_type": "Vinyl",
     "created_at": "2026-04-13T12:43:19+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Maroon 5",
       "Music",
@@ -7877,7 +7897,7 @@
     "vendor": "Maroon 5",
     "product_type": "Vinyl",
     "created_at": "2026-04-13T12:42:22+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Maroon 5",
       "Music",
@@ -7898,7 +7918,7 @@
     "vendor": "Akon",
     "product_type": "Vinyl",
     "created_at": "2026-04-10T16:21:23+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Akon",
       "Music",
@@ -7919,7 +7939,7 @@
     "vendor": "Black Eyed Peas",
     "product_type": "Vinyl",
     "created_at": "2026-04-10T15:56:36+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Black Eyed Peas",
       "Music",
@@ -7940,7 +7960,7 @@
     "vendor": "Niall Horan",
     "product_type": "Vinyl",
     "created_at": "2026-04-09T11:49:12+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -7961,7 +7981,7 @@
     "vendor": "Billie Eilish",
     "product_type": "CD",
     "created_at": "2026-04-02T12:10:48+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Billie Eilish",
       "Music"
@@ -7981,7 +8001,7 @@
     "vendor": "Billie Eilish",
     "product_type": "Vinyl",
     "created_at": "2026-04-02T12:11:36+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Billie Eilish",
       "Music"
@@ -8001,7 +8021,7 @@
     "vendor": "SIENNA SPIRO",
     "product_type": "Vinyl",
     "created_at": "2026-03-13T10:51:40+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -8022,7 +8042,7 @@
     "vendor": "The Pussycat Dolls",
     "product_type": "Vinyl",
     "created_at": "2026-03-12T12:28:07+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -8043,7 +8063,7 @@
     "vendor": "The Pussycat Dolls",
     "product_type": "CD",
     "created_at": "2026-03-12T12:21:48+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -8064,7 +8084,7 @@
     "vendor": "Nick Jonas",
     "product_type": "Vinyl",
     "created_at": "2025-12-01T22:38:56+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Jonas Brothers",
       "Music",
@@ -8086,7 +8106,7 @@
     "vendor": "Niall Horan",
     "product_type": "Vinyl",
     "created_at": "2025-11-27T11:45:23+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Niall Horan"
@@ -8106,7 +8126,7 @@
     "vendor": "Niall Horan",
     "product_type": "CD",
     "created_at": "2025-11-27T11:44:25+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Niall Horan"
@@ -8126,7 +8146,7 @@
     "vendor": "Aerosmith & YUNGBLUD",
     "product_type": "Vinyl",
     "created_at": "2025-09-17T11:44:59+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NEW",
@@ -8147,7 +8167,7 @@
     "vendor": "Aerosmith & YUNGBLUD",
     "product_type": "Vinyl",
     "created_at": "2025-09-17T11:42:17+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Aerosmith",
       "Music",
@@ -8169,7 +8189,7 @@
     "vendor": "Aerosmith & YUNGBLUD",
     "product_type": "CD",
     "created_at": "2025-09-17T11:46:05+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Aerosmith",
       "Music",
@@ -8191,7 +8211,7 @@
     "vendor": "Rihanna",
     "product_type": "Vinyl",
     "created_at": "2025-09-02T16:24:50+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Rihanna"
@@ -8211,7 +8231,7 @@
     "vendor": "Rihanna",
     "product_type": "Vinyl",
     "created_at": "2025-09-02T15:31:23+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Rihanna"
@@ -8231,7 +8251,7 @@
     "vendor": "Rihanna",
     "product_type": "Vinyl",
     "created_at": "2025-09-02T12:16:42+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Rihanna"
@@ -8251,7 +8271,7 @@
     "vendor": "Lewis Capaldi",
     "product_type": "CD",
     "created_at": "2025-08-08T07:53:54+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Lewis Capaldi",
       "Music"
@@ -8271,7 +8291,7 @@
     "vendor": "Lewis Capaldi",
     "product_type": "Vinyl",
     "created_at": "2025-08-08T07:54:49+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Lewis Capaldi",
       "Music"
@@ -8291,7 +8311,7 @@
     "vendor": "Nine Inch Nails",
     "product_type": "Vinyl",
     "created_at": "2025-08-06T16:38:42+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "NIN",
@@ -8312,7 +8332,7 @@
     "vendor": "Doechii",
     "product_type": "Vinyl",
     "created_at": "2025-07-23T17:29:54+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Doechii",
       "Music"
@@ -8332,7 +8352,7 @@
     "vendor": "Doechii",
     "product_type": "Vinyl",
     "created_at": "2025-07-23T17:26:58+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Doechii",
       "Music"
@@ -8352,7 +8372,7 @@
     "vendor": "HAIM",
     "product_type": "Vinyl",
     "created_at": "2025-07-02T18:15:55+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "HAIM",
       "Music"
@@ -8372,7 +8392,7 @@
     "vendor": "HAIM",
     "product_type": "Vinyl",
     "created_at": "2025-07-02T18:14:27+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "HAIM",
       "Music"
@@ -8392,7 +8412,7 @@
     "vendor": "YUNGBLUD",
     "product_type": "CD",
     "created_at": "2025-06-19T16:23:29+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -8413,7 +8433,7 @@
     "vendor": "YUNGBLUD",
     "product_type": "CD",
     "created_at": "2025-06-19T16:20:46+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -8434,7 +8454,7 @@
     "vendor": "YUNGBLUD",
     "product_type": "CD",
     "created_at": "2025-06-13T16:06:42+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -8455,7 +8475,7 @@
     "vendor": "YUNGBLUD",
     "product_type": "CD",
     "created_at": "2025-06-13T16:06:06+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -8476,7 +8496,7 @@
     "vendor": "YUNGBLUD",
     "product_type": "CD",
     "created_at": "2025-06-13T16:01:50+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -8497,7 +8517,7 @@
     "vendor": "mgk",
     "product_type": "CD",
     "created_at": "2025-06-13T16:10:19+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "mgk",
@@ -8518,7 +8538,7 @@
     "vendor": "YUNGBLUD",
     "product_type": "CD",
     "created_at": "2025-06-13T16:02:11+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -8539,7 +8559,7 @@
     "vendor": "HAIM",
     "product_type": "Vinyl",
     "created_at": "2025-06-11T17:47:06+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "HAIM",
       "Music"
@@ -8559,7 +8579,7 @@
     "vendor": "HAIM",
     "product_type": "CD",
     "created_at": "2025-06-11T17:46:09+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "HAIM",
       "Music"
@@ -8579,7 +8599,7 @@
     "vendor": "Chappell Roan",
     "product_type": "Vinyl",
     "created_at": "2025-05-19T15:11:13+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Chappell Roan",
       "Music"
@@ -8599,7 +8619,7 @@
     "vendor": "Chappell Roan",
     "product_type": "Vinyl",
     "created_at": "2025-05-19T15:10:28+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Chappell Roan",
       "Music"
@@ -8619,7 +8639,7 @@
     "vendor": "Chappell Roan",
     "product_type": "Vinyl",
     "created_at": "2025-05-19T15:09:42+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Chappell Roan",
       "Music"
@@ -8639,7 +8659,7 @@
     "vendor": "Alan Menken, Howard Ashman, Lin-Manuel Miranda",
     "product_type": "CD",
     "created_at": "2025-04-28T00:39:04+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Disney",
       "Music"
@@ -8659,7 +8679,7 @@
     "vendor": "Doechii",
     "product_type": "Vinyl",
     "created_at": "2025-04-19T18:51:58+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Doechii",
       "Music"
@@ -8679,7 +8699,7 @@
     "vendor": "Doechii",
     "product_type": "VInyl",
     "created_at": "2025-04-19T18:51:06+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Doechii",
       "Music"
@@ -8699,7 +8719,7 @@
     "vendor": "Doechii",
     "product_type": "CD",
     "created_at": "2025-04-19T18:48:59+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Doechii",
       "Music"
@@ -8719,7 +8739,7 @@
     "vendor": "Kendrick Lamar",
     "product_type": "Vinyl",
     "created_at": "2025-04-17T16:49:58+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Kendrick Lamar",
       "Music"
@@ -8739,7 +8759,7 @@
     "vendor": "Joe Jonas",
     "product_type": "Vinyl",
     "created_at": "2025-04-17T15:39:52+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Joe Jonas",
       "Jonas Brothers",
@@ -8760,7 +8780,7 @@
     "vendor": "Joe Jonas",
     "product_type": "CD",
     "created_at": "2025-04-17T15:38:33+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Joe Jonas",
       "Jonas Brothers",
@@ -8781,7 +8801,7 @@
     "vendor": "Cynthia Erivo",
     "product_type": "Vinyl",
     "created_at": "2025-04-17T12:40:52+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Cynthia Erivo",
       "Music"
@@ -8801,7 +8821,7 @@
     "vendor": "Dean Lewis",
     "product_type": "Vinyl",
     "created_at": "2025-04-17T12:01:40+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Dean Lewis",
       "Music"
@@ -8821,7 +8841,7 @@
     "vendor": "Selena Gomez, benny blanco",
     "product_type": "CD",
     "created_at": "2025-02-22T18:05:30+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -8842,7 +8862,7 @@
     "vendor": "Imagine Dragons",
     "product_type": "Vinyl",
     "created_at": "2025-02-21T11:08:49+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Imagine Dragons",
       "Music"
@@ -8862,7 +8882,7 @@
     "vendor": "Maroon 5",
     "product_type": "CD",
     "created_at": "2025-01-22T14:47:46+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Maroon 5",
       "Music"
@@ -8882,7 +8902,7 @@
     "vendor": "Sabrina Carpenter",
     "product_type": "Vinyl",
     "created_at": "2024-11-11T18:46:07+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Sabrina Carpenter"
@@ -8902,7 +8922,7 @@
     "vendor": "Hozier",
     "product_type": "Vinyl",
     "created_at": "2024-11-11T18:42:23+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Hozier",
       "Music"
@@ -8922,7 +8942,7 @@
     "vendor": "Alessia Cara",
     "product_type": "Vinyl",
     "created_at": "2024-10-22T20:56:07+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Alessia Cara",
       "Music"
@@ -8942,7 +8962,7 @@
     "vendor": "Alessia Cara",
     "product_type": "CD",
     "created_at": "2024-10-22T20:54:46+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Alessia Cara",
       "Music"
@@ -8962,7 +8982,7 @@
     "vendor": "Hozier",
     "product_type": "Vinyl",
     "created_at": "2024-10-17T16:28:48+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Hozier",
       "Music"
@@ -8982,7 +9002,7 @@
     "vendor": "Hozier",
     "product_type": "CD",
     "created_at": "2024-10-17T16:17:13+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Hozier",
       "Music"
@@ -9002,7 +9022,7 @@
     "vendor": "Hozier",
     "product_type": "Vinyl",
     "created_at": "2024-10-17T16:15:50+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Hozier",
       "Music"
@@ -9022,7 +9042,7 @@
     "vendor": "Shawn Mendes",
     "product_type": "CD",
     "created_at": "2024-10-11T11:22:41+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -9043,7 +9063,7 @@
     "vendor": "Shawn Mendes",
     "product_type": "Vinyl",
     "created_at": "2024-10-11T11:20:49+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "Music",
@@ -9064,7 +9084,7 @@
     "vendor": "Dean Lewis",
     "product_type": "Vinyl",
     "created_at": "2024-10-10T15:47:27+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Dean Lewis",
       "Music"
@@ -9084,7 +9104,7 @@
     "vendor": "Dean Lewis",
     "product_type": "CD",
     "created_at": "2024-10-10T15:44:24+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Dean Lewis",
       "Music"
@@ -9104,7 +9124,7 @@
     "vendor": "Dean Lewis",
     "product_type": "Vinyl",
     "created_at": "2024-10-10T15:41:48+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Dean Lewis",
       "Music"
@@ -9124,7 +9144,7 @@
     "vendor": "Dean Lewis",
     "product_type": "Vinyl",
     "created_at": "2024-10-10T15:43:08+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Dean Lewis",
       "Music"
@@ -9144,7 +9164,7 @@
     "vendor": "Dean Lewis",
     "product_type": "CD",
     "created_at": "2024-10-10T15:39:57+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Dean Lewis",
       "Music"
@@ -9164,7 +9184,7 @@
     "vendor": "FINNEAS",
     "product_type": "CD",
     "created_at": "2024-10-10T12:15:44+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "FINNEAS",
@@ -9185,7 +9205,7 @@
     "vendor": "FINNEAS",
     "product_type": "Vinyl",
     "created_at": "2024-10-10T12:13:44+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "FINNEAS",
@@ -9206,7 +9226,7 @@
     "vendor": "FINNEAS",
     "product_type": "Vinyl",
     "created_at": "2024-10-10T12:11:23+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "FINNEAS",
@@ -9227,7 +9247,7 @@
     "vendor": "FINNEAS",
     "product_type": "CD",
     "created_at": "2024-10-10T12:12:35+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "FINNEAS",
@@ -9248,7 +9268,7 @@
     "vendor": "OneRepublic",
     "product_type": "CD",
     "created_at": "2024-09-23T16:33:35+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "OneRepublic"
@@ -9268,7 +9288,7 @@
     "vendor": "OneRepublic",
     "product_type": "Vinyl",
     "created_at": "2024-09-23T16:30:56+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "OneRepublic"
@@ -9288,7 +9308,7 @@
     "vendor": "The Beatles",
     "product_type": "Vinyl",
     "created_at": "2024-09-12T19:41:16+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Beatles"
@@ -9308,7 +9328,7 @@
     "vendor": "The Beatles",
     "product_type": "Vinyl",
     "created_at": "2024-09-12T19:38:58+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Beatles"
@@ -9328,7 +9348,7 @@
     "vendor": "The Beatles",
     "product_type": "Vinyl",
     "created_at": "2024-09-12T19:37:06+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "OST",
@@ -9349,7 +9369,7 @@
     "vendor": "The Beatles",
     "product_type": "Vinyl",
     "created_at": "2024-09-12T19:32:33+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Beatles"
@@ -9369,7 +9389,7 @@
     "vendor": "Justin Bieber",
     "product_type": "Cassette",
     "created_at": "2024-09-11T17:57:39+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Justin Bieber",
       "Music"
@@ -9389,7 +9409,7 @@
     "vendor": "Justin Bieber",
     "product_type": "CD",
     "created_at": "2024-09-11T17:54:20+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Justin Bieber",
       "Music"
@@ -9409,7 +9429,7 @@
     "vendor": "Justin Bieber",
     "product_type": "Cassette",
     "created_at": "2024-09-11T17:56:40+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Justin Bieber",
       "Music"
@@ -9429,7 +9449,7 @@
     "vendor": "Justin Bieber",
     "product_type": "CD",
     "created_at": "2024-09-11T17:53:15+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Justin Bieber",
       "Music"
@@ -9449,7 +9469,7 @@
     "vendor": "Justin Bieber",
     "product_type": "Cassette",
     "created_at": "2024-09-11T17:55:43+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Justin Bieber",
       "Music"
@@ -9469,7 +9489,7 @@
     "vendor": "Sam Smith",
     "product_type": "Cassette",
     "created_at": "2024-09-11T12:11:43+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Sam Smith"
@@ -9489,7 +9509,7 @@
     "vendor": "Sam Smith",
     "product_type": "Vinyl",
     "created_at": "2024-09-11T12:10:07+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Sam Smith"
@@ -9509,7 +9529,7 @@
     "vendor": "Katy Perry",
     "product_type": "Vinyl",
     "created_at": "2024-07-12T13:29:38+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Katy Perry",
       "Music"
@@ -9529,7 +9549,7 @@
     "vendor": "Post Malone",
     "product_type": "CD",
     "created_at": "2024-06-27T17:17:42+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Post Malone"
@@ -9549,7 +9569,7 @@
     "vendor": "Post Malone",
     "product_type": "Vinyl",
     "created_at": "2024-06-27T17:20:24+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Post Malone"
@@ -9569,7 +9589,7 @@
     "vendor": "Post Malone",
     "product_type": "CD",
     "created_at": "2024-06-27T15:46:27+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Post Malone"
@@ -9589,7 +9609,7 @@
     "vendor": "Post Malone",
     "product_type": "CD",
     "created_at": "2024-06-27T15:44:48+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Post Malone"
@@ -9609,7 +9629,7 @@
     "vendor": "Gracie Abrams",
     "product_type": "Vinyl",
     "created_at": "2024-06-26T16:17:26+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Gracie Abrams",
       "Music"
@@ -9629,7 +9649,7 @@
     "vendor": "Camila Cabello",
     "product_type": "CD",
     "created_at": "2024-06-26T16:31:51+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "BFCM",
       "Camila Cabello",
@@ -9642,26 +9662,6 @@
     "available": true,
     "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/Standard-CD_bbb1efae-adb5-4ecc-b27f-e17223cff83b.jpg?v=1719391172"
   },
-  "49013737095457": {
-    "product_id": 9345669005601,
-    "title": "Blue Banisters Exclusive CD #1",
-    "handle": "blue-banister-d2c-cd1",
-    "url": "https://umusic.my/products/blue-banister-d2c-cd1",
-    "vendor": "Lana Del Rey",
-    "product_type": "CD",
-    "created_at": "2024-05-16T10:34:14+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
-    "tags": [
-      "Lana Del Rey",
-      "Music"
-    ],
-    "variant_title": null,
-    "sku": "3874147",
-    "price": "70.00",
-    "compare_at_price": null,
-    "available": true,
-    "image": "https://cdn.shopify.com/s/files/1/0763/0707/1265/files/BlueBanisterD2CCD_1.jpg?v=1715827174"
-  },
   "49013740962081": {
     "product_id": 9345669300513,
     "title": "Blue Banisters Exclusive CD #2",
@@ -9670,7 +9670,7 @@
     "vendor": "Lana Del Rey",
     "product_type": "CD",
     "created_at": "2024-05-16T10:35:06+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Lana Del Rey",
       "Music"
@@ -9690,7 +9690,7 @@
     "vendor": "Taylor Swift",
     "product_type": "CD",
     "created_at": "2024-05-15T17:58:16+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -9710,7 +9710,7 @@
     "vendor": "Taylor Swift",
     "product_type": "CD",
     "created_at": "2024-05-15T17:56:36+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "Taylor Swift"
@@ -9730,7 +9730,7 @@
     "vendor": "The Beatles",
     "product_type": "Vinyl",
     "created_at": "2024-05-08T17:18:07+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Beatles"
@@ -9750,7 +9750,7 @@
     "vendor": "The Beatles",
     "product_type": "CD",
     "created_at": "2024-05-08T17:35:52+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Beatles"
@@ -9770,7 +9770,7 @@
     "vendor": "The Beatles",
     "product_type": "CD",
     "created_at": "2024-05-08T17:36:43+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Beatles"
@@ -9790,7 +9790,7 @@
     "vendor": "The Beatles",
     "product_type": "Vinyl",
     "created_at": "2024-05-08T17:05:45+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Beatles"
@@ -9810,7 +9810,7 @@
     "vendor": "The Beatles",
     "product_type": "Vinyl",
     "created_at": "2024-05-08T17:03:57+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Beatles"
@@ -9830,7 +9830,7 @@
     "vendor": "The Beatles",
     "product_type": "Vinyl",
     "created_at": "2024-05-08T17:32:47+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Beatles"
@@ -9850,7 +9850,7 @@
     "vendor": "The Beatles",
     "product_type": "Vinyl",
     "created_at": "2024-05-08T17:19:18+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Beatles"
@@ -9870,7 +9870,7 @@
     "vendor": "The Beatles",
     "product_type": "Vinyl",
     "created_at": "2024-05-08T16:52:30+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Beatles"
@@ -9890,7 +9890,7 @@
     "vendor": "The Beatles",
     "product_type": "CD",
     "created_at": "2024-05-08T16:46:33+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music",
       "The Beatles"
@@ -9910,7 +9910,7 @@
     "vendor": "Katy Perry",
     "product_type": "Vinyl",
     "created_at": "2024-05-09T15:36:55+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Katy Perry",
       "Music"
@@ -9930,7 +9930,7 @@
     "vendor": "Katy Perry",
     "product_type": "CD",
     "created_at": "2024-05-09T15:17:10+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Katy Perry",
       "Music"
@@ -9950,7 +9950,7 @@
     "vendor": "Imagine Dragons",
     "product_type": "Vinyl",
     "created_at": "2024-05-08T12:45:10+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Imagine Dragons",
       "Music"
@@ -9970,7 +9970,7 @@
     "vendor": "Imagine Dragons",
     "product_type": "Vinyl",
     "created_at": "2024-05-06T17:34:48+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Imagine Dragons",
       "Music"
@@ -9990,7 +9990,7 @@
     "vendor": "Imagine Dragons",
     "product_type": "Vinyl",
     "created_at": "2024-05-06T17:32:52+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Imagine Dragons",
       "Music"
@@ -10010,7 +10010,7 @@
     "vendor": "Imagine Dragons",
     "product_type": "CD",
     "created_at": "2024-05-06T17:22:01+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Imagine Dragons",
       "Music"
@@ -10030,7 +10030,7 @@
     "vendor": "Halsey",
     "product_type": "Vinyl",
     "created_at": "2024-04-30T18:32:36+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Halsey",
       "Music"
@@ -10050,7 +10050,7 @@
     "vendor": "Ellie Goulding",
     "product_type": "Vinyl",
     "created_at": "2024-04-30T18:25:32+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Ellie Goulding",
       "Music"
@@ -10070,7 +10070,7 @@
     "vendor": "Ellie Goulding",
     "product_type": "Vinyl",
     "created_at": "2024-04-30T18:24:32+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Ellie Goulding",
       "Music"
@@ -10090,7 +10090,7 @@
     "vendor": "Ellie Goulding",
     "product_type": "CD",
     "created_at": "2024-04-30T18:23:19+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Ellie Goulding",
       "Music"
@@ -10110,7 +10110,7 @@
     "vendor": "Ellie Goulding",
     "product_type": "CD",
     "created_at": "2024-04-30T18:21:18+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Ellie Goulding",
       "Music"
@@ -10130,7 +10130,7 @@
     "vendor": "Imagine Dragons",
     "product_type": "CD",
     "created_at": "2024-04-22T18:27:32+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Imagine Dragons",
       "Music"
@@ -10150,7 +10150,7 @@
     "vendor": "Imagine Dragons",
     "product_type": "Vinyl",
     "created_at": "2024-04-22T18:25:24+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Imagine Dragons",
       "Music"
@@ -10170,7 +10170,7 @@
     "vendor": "ZAYN",
     "product_type": "Vinyl",
     "created_at": "2024-04-02T12:51:53+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Music"
     ],
@@ -10189,7 +10189,7 @@
     "vendor": "Ariana Grande",
     "product_type": "CD",
     "created_at": "2024-04-01T23:56:07+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Ariana Grande",
       "Music"
@@ -10209,7 +10209,7 @@
     "vendor": "Metallica",
     "product_type": "Vinyl",
     "created_at": "2024-03-14T15:07:16+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Metallica",
       "Music"
@@ -10229,7 +10229,7 @@
     "vendor": "Metallica",
     "product_type": "Vinyl",
     "created_at": "2024-03-14T15:05:29+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Metallica",
       "Music"
@@ -10249,7 +10249,7 @@
     "vendor": "Metallica",
     "product_type": "Vinyl",
     "created_at": "2024-03-14T14:53:43+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Metallica",
       "Music"
@@ -10269,7 +10269,7 @@
     "vendor": "Metallica",
     "product_type": "Vinyl",
     "created_at": "2024-03-13T17:20:44+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Metallica",
       "Music"
@@ -10289,7 +10289,7 @@
     "vendor": "Metallica",
     "product_type": "Vinyl",
     "created_at": "2024-03-13T17:14:15+08:00",
-    "updated_at": "2026-12-05T16:52:14+08:00",
+    "updated_at": "2026-12-09T20:27:02+08:00",
     "tags": [
       "Metallica",
       "Music"
